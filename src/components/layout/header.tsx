@@ -1,0 +1,8 @@
+"use client";
+import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
+import { categories } from "@/config/tools";
+import { Logo } from "./logo";
+import { ThemeToggle } from "./theme-toggle";
+export function Header() { const [open, setOpen] = useState(false); return <header className="sticky top-0 z-50 py-3"><div className="container premium-panel flex h-16 items-center justify-between rounded-2xl px-4 backdrop-blur-xl sm:px-5"><Logo /><nav className="hidden items-center rounded-xl border border-border/70 bg-muted/55 p-1 lg:flex" aria-label="Primary navigation">{categories.map((category) => <Link key={category.id} href={category.path} className="rounded-lg px-4 py-2 text-sm font-semibold text-muted-foreground transition-all hover:bg-surface hover:text-foreground hover:shadow-sm">{category.shortName}</Link>)}<Link href="/#all-tools" className="rounded-lg bg-foreground px-4 py-2 text-sm font-semibold text-background shadow-sm transition-transform hover:-translate-y-0.5">All tools</Link></nav><div className="flex items-center gap-1"><ThemeToggle /><button className="grid size-11 place-items-center rounded-xl hover:bg-muted lg:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X size={21} /> : <Menu size={21} />}</button></div></div>{open && <nav className="container premium-panel mt-2 grid gap-1 rounded-2xl p-3 lg:hidden" aria-label="Mobile navigation">{categories.map((category) => <Link key={category.id} href={category.path} onClick={() => setOpen(false)} className="rounded-xl px-3 py-3 text-sm font-semibold hover:bg-muted">{category.name}</Link>)}</nav>}</header>; }
