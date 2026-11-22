@@ -1,13 +1,13 @@
-# Toolora
+# ToolAura
 
-Toolora is a privacy-conscious, all-in-one online tools platform built with Next.js, React, TypeScript, and Tailwind CSS.
+ToolAura is a privacy-conscious, all-in-one online tools platform built with Next.js, React, TypeScript, and Tailwind CSS.
 
 ## Current status
 
 The enhanced working release includes:
 
 - Responsive homepage and five tool category pages
-- Search and dedicated pages for all 41 tools
+- Search and dedicated pages for every tool
 - Light and dark themes
 - Reusable layout, cards, icons, and UI primitives
 - About, Contact, FAQ, Privacy, Terms, and Disclaimer pages
@@ -55,10 +55,11 @@ npm run build
 - PDF compression is lossless. Already optimized PDFs may not become smaller.
 - PDF password protection uses local QPDF WebAssembly with AES-256.
 - PDF-to-JPG renders selected pages locally and downloads multiple pages as a ZIP.
+- Image to Text uses `tesseract.js` (Apache-2.0). Its engine and language data are downloaded from a public CDN on first use; images are processed in the browser.
 - Background removal uses `@imgly/background-removal`, which is distributed under the AGPL. Review its license obligations or obtain an appropriate commercial license before a closed-source production launch.
 
 ## Deployment
 
 Set the environment variables in Vercel, import the repository, and deploy. Update `NEXT_PUBLIC_SITE_URL` to the final HTTPS domain before the production build. No database is required for the initial release.
 
-Toolora does not contain or require automated GitHub publishing; repository pushes remain owner-controlled.
+ToolAura does not contain or require automated GitHub publishing; repository pushes remain owner-controlled.
