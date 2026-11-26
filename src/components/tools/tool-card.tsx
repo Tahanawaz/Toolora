@@ -1,5 +1,12 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import type { Tool, ToolCategory } from "@/config/tools";
 import { ToolIcon } from "./tool-icon";
-export function ToolCard({ tool, category }: { tool: Tool; category: ToolCategory }) { return <Link id={tool.slug} href={`${category.path}/${tool.slug}`} className="premium-card group flex h-full min-h-48 flex-col rounded-[1.35rem] border border-border/80 bg-surface/90 p-5 shadow-[0_8px_30px_rgba(26,32,67,.05)] transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/25 hover:shadow-[0_22px_55px_rgba(79,70,229,.12)]"><div className="flex items-start justify-between"><div className={`tool-icon tool-icon-${category.accent} transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3`}><ToolIcon name={tool.icon} /></div><span className="rounded-full border border-border bg-muted/60 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-muted-foreground">{category.shortName}</span></div><h3 className="mt-5 text-[1.02rem] font-extrabold tracking-[-.02em]">{tool.name}</h3><p className="mt-1.5 flex-1 text-sm leading-6 text-muted-foreground">{tool.description}</p><span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-primary">Open tool <ChevronRight className="size-4 transition-transform group-hover:translate-x-1" /></span></Link>; }
+
+export function ToolCard({ tool, category }: { tool: Tool; category: ToolCategory }) {
+  return <Link id={tool.slug} href={`${category.path}/${tool.slug}`} className="premium-card group flex h-full flex-col rounded-2xl border border-border bg-surface p-4 sm:p-5 transition-[border-color,box-shadow] duration-200 hover:border-foreground/20 hover:shadow-[0_8px_24px_-14px_rgba(15,23,42,.25)]">
+    <div className="flex items-start justify-between"><span className={`tool-icon tool-icon-${category.accent}`}><ToolIcon name={tool.icon} /></span><ArrowUpRight className="size-4 text-muted-foreground opacity-0 transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100" aria-hidden="true" /></div>
+    <h3 className="mt-4 text-[.95rem] font-bold leading-snug sm:mt-5 sm:text-base">{tool.name}</h3>
+    <p className="mt-1.5 hidden text-sm leading-6 text-muted-foreground sm:block">{tool.description}</p>
+  </Link>;
+}

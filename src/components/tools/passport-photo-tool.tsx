@@ -84,7 +84,7 @@ export function PassportPhotoTool() {
     try {
       const { canvas, copies } = renderSheet(renderPhoto(image, widthPx, heightPx, zoom / 100, posX, posY));
       const blob = await canvasToBlob(canvas, "image/jpeg", .95); const name = `passport-photo-sheet-4x6-toolaura.jpg`;
-      downloadBlob(blob, name); setReady({ name, size: blob.size, details: `${copies} copies on a 4 × 6 inch sheet at ${DPI} DPI — print at 100% scale` });
+      downloadBlob(blob, name); setReady({ name, size: blob.size, details: `${copies} copies on a 4 × 6 inch sheet at ${DPI} DPI. Print at 100% scale` });
     } catch (caught) { setError(caught instanceof Error ? caught.message : "The print sheet could not be created."); } finally { setLoading(false); }
   }
   function clear() { setFile(undefined); setImage(undefined); setReady(undefined); setError(""); }

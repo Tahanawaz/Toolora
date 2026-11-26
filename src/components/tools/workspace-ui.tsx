@@ -1,5 +1,5 @@
 "use client";
-import { AlertCircle, Check, CheckCircle2, Clipboard, Download, LoaderCircle, RotateCcw, Sparkles } from "lucide-react";
+import { AlertCircle, Check, CheckCircle2, Clipboard, Download, LoaderCircle, RotateCcw } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { downloadText } from "@/lib/download";
@@ -16,7 +16,7 @@ export function OutputPanel({ output, filename, onReset, title = "Result", meta,
   </section>;
 }
 
-export function ReadyBadge({ title, details }: { title: string; details: React.ReactNode }) { return <div className="flex items-start gap-3 rounded-2xl border border-emerald-300/80 bg-gradient-to-br from-emerald-50 to-white p-4 text-emerald-900 shadow-sm dark:border-emerald-900 dark:from-emerald-950/50 dark:to-surface dark:text-emerald-200"><span className="grid size-10 shrink-0 place-items-center rounded-xl bg-emerald-100 dark:bg-emerald-900"><Sparkles className="size-5" /></span><span className="min-w-0"><strong className="block font-extrabold">{title}</strong><span className="mt-1 block text-sm leading-6 text-emerald-800/80 dark:text-emerald-300/80">{details}</span></span></div>; }
+export function ReadyBadge({ title, details }: { title: string; details: React.ReactNode }) { return <div className="flex items-start gap-3 rounded-2xl border border-emerald-300/80 bg-gradient-to-br from-emerald-50 to-white p-4 text-emerald-900 shadow-sm dark:border-emerald-900 dark:from-emerald-950/50 dark:to-surface dark:text-emerald-200"><span className="grid size-10 shrink-0 place-items-center rounded-xl bg-emerald-100 dark:bg-emerald-900"><CheckCircle2 className="size-5" /></span><span className="min-w-0"><strong className="block font-extrabold">{title}</strong><span className="mt-1 block text-sm leading-6 text-emerald-800/80 dark:text-emerald-300/80">{details}</span></span></div>; }
 
 function HighlightedCode({ value, language }: { value: string; language?: string }) {
   if (language !== "JSON") return <pre className="whitespace-pre-wrap break-all">{value}</pre>;

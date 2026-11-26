@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "ToolAura",
-  tagline: "Smart Tools. Simple Solutions.",
-  description: "Free, privacy-conscious PDF, image, text, and developer tools that work in your browser.",
+  tagline: "Free PDF, Image & Text Tools",
+  description: "Free PDF, image, text and developer tools that run in your browser. No sign-up, and your files are never uploaded.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
 };

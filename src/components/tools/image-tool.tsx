@@ -26,7 +26,7 @@ export function ImageTool({ slug }: { slug: string }) {
     if (slug === "image-watermark") { const size = Math.max(18, Math.round(canvas.width / 24)); context.font = `700 ${size}px system-ui`; context.textAlign = "right"; context.textBaseline = "bottom"; const padding = Math.round(size * .65); context.lineWidth = Math.max(2, size / 12); context.strokeStyle = "rgba(0,0,0,.55)"; context.fillStyle = "rgba(255,255,255,.88)"; context.strokeText(watermark, canvas.width - padding, canvas.height - padding); context.fillText(watermark, canvas.width - padding, canvas.height - padding); }
     const optimized = sizeTool ? await encodeToTargetSize(canvas, targetKb * 1024) : null;
     let blob: Blob = optimized?.blob ?? await canvasToBlob(canvas, mime, quality); image.close();
-    if (optimized && file.size <= targetKb * 1024 && blob.size >= file.size) { blob = file; setSizeDetails(`original kept — it is already under the ${formatBytes(targetKb * 1024)} target`); }
+    if (optimized && file.size <= targetKb * 1024 && blob.size >= file.size) { blob = file; setSizeDetails(`original kept, it is already under the ${formatBytes(targetKb * 1024)} target`); }
     else if (optimized) setSizeDetails(`${optimized.width} × ${optimized.height}px · ${Math.round(optimized.quality * 100)}% quality · target ${formatBytes(targetKb * 1024)}`); setResult(blob); setResultUrl(URL.createObjectURL(blob));
   } catch (caught) { setError(caught instanceof Error ? caught.message : "Unable to process this image."); } finally { setLoading(false); } }
   const extension = result?.type === "image/png" ? "png" : result?.type === "image/webp" ? "webp" : "jpg";
