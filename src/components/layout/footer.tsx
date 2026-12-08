@@ -10,7 +10,7 @@ const companyLinks = [["About", "/about"], ["Contact", "/contact"], ["FAQ", "/fa
 const legalLinks = [["Privacy Policy", "/privacy"], ["Terms", "/terms"], ["Disclaimer", "/disclaimer"]];
 
 export function Footer() {
-  return <footer className="mt-24 bg-[#0b0f1a] text-white">
+  return <footer className="mt-24 border-t border-white/10 bg-[#0a0914] bg-[radial-gradient(60rem_24rem_at_15%_0%,rgba(99,102,241,.2),transparent_70%),radial-gradient(40rem_20rem_at_90%_10%,rgba(192,38,211,.12),transparent_70%)] text-white">
     <div className="container">
       {/* Ask */}
       <div className="flex flex-col gap-6 border-b border-white/10 py-12 md:flex-row md:items-center md:justify-between">

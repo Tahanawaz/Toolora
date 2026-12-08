@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { ToolCard } from "@/components/tools/tool-card";
 import { ToolIcon } from "@/components/tools/tool-icon";
@@ -26,13 +26,14 @@ export default function Home() {
   const popular = allTools.filter((tool) => tool.popular).slice(0, 8);
   const toolFor = (path: string) => allTools.find((tool) => `${tool.category.path}/${tool.slug}` === path);
   return <>
-    <section className="relative z-10 -mt-22 overflow-x-clip border-b border-border bg-surface pt-22">
+    <section className="relative isolate z-10 -mt-22 border-b border-border bg-surface pt-22">
+      <div className="aurora" aria-hidden="true" />
       <div className="container relative grid items-center gap-12 pb-16 pt-16 sm:pb-20 sm:pt-24 lg:grid-cols-[1fr_auto]">
         <div className="hero-in max-w-3xl">
-          <p className="text-sm font-medium text-muted-foreground">{allTools.length} free tools. No account needed.</p>
-          <h1 className="mt-4 text-[2.6rem] font-semibold leading-[1.16] sm:text-6xl sm:leading-[1.08] lg:text-[4.2rem]">Merge a PDF,<br /><span className="scribble">shrink a photo<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength={1} d="M2 8.5C40 3.5 92 2.8 132 5.2c22 1.3 44 3.4 66 1.6" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" /></svg></span>,<br />fix some text.</h1>
+          <p><span className="pill"><span className="size-1.5 rounded-full bg-emerald-500 shadow-[0_0_0_3px_rgba(16,185,129,.18)]" />{allTools.length} free tools. No account needed.</span></p>
+          <h1 className="mt-6 text-[2.6rem] font-semibold leading-[1.16] sm:text-6xl sm:leading-[1.08] lg:text-[4.2rem]">Merge a PDF,<br /><span className="scribble"><span className="text-gradient">shrink a photo</span><svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength={1} d="M2 8.5C40 3.5 92 2.8 132 5.2c22 1.3 44 3.4 66 1.6" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" /></svg></span>,<br />fix some text.</h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-muted-foreground">Simple tools that run right in your browser. Your files stay on your device, and there&rsquo;s nothing to sign up for.</p>
-          <div className="relative z-50 mt-9 max-w-2xl rounded-[1.2rem] border border-border bg-surface p-1.5 shadow-[0_1px_2px_rgba(15,23,42,.04),0_10px_30px_-16px_rgba(15,23,42,.18)]"><ToolSearch /></div>
+          <div className="relative z-50 mt-9 max-w-2xl panel rounded-[1.4rem] p-1.5 shadow-(--shadow-lift)! transition-colors focus-within:border-primary/40"><ToolSearch /></div>
           <p className="mt-4 text-sm text-muted-foreground">Try &ldquo;20kb&rdquo;, &ldquo;merge&rdquo; or &ldquo;passport&rdquo;.</p>
         </div>
         <ExampleCard />
@@ -46,14 +47,14 @@ export default function Home() {
       <Reveal stagger className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">{popular.map((tool) => <ToolCard key={`${tool.category.id}-${tool.slug}`} tool={tool} category={tool.category} />)}</Reveal>
     </section>
 
-    <section className="border-y border-border bg-surface py-20">
+    <section className="border-y border-border bg-surface py-24">
       <div className="container grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
         <div>
           <h2 id="jobs-title" className="text-3xl font-semibold sm:text-4xl">What people use it for</h2>
           <p className="mt-4 max-w-sm leading-7 text-muted-foreground">Most visits are one quick job. If yours is on this list, it&rsquo;s one click away.</p>
         </div>
-        <ul aria-labelledby="jobs-title" className="divide-y divide-border border-y border-border">
-          {jobs.map((job) => { const tool = toolFor(job.path); return <li key={job.path}><Link href={job.path} className="group flex items-center gap-4 py-4 transition-colors hover:text-primary">
+        <ul aria-labelledby="jobs-title" className="panel divide-y divide-border overflow-hidden rounded-3xl">
+          {jobs.map((job) => { const tool = toolFor(job.path); return <li key={job.path}><Link href={job.path} className="group flex items-center gap-4 px-5 py-4.5 transition-colors hover:bg-muted/60 hover:text-primary sm:px-6">
             <span className="flex-1 font-medium">{job.text}</span>
             {tool && <span className="hidden shrink-0 text-sm text-muted-foreground transition-colors group-hover:text-primary sm:block">{tool.name}</span>}
             <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary" />
@@ -65,7 +66,7 @@ export default function Home() {
     <section id="all-tools" className="container scroll-mt-24 py-20">
       <SectionHeading id="categories-title" title="Browse by type" />
       <Reveal stagger className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {categories.map((category) => <Link href={category.path} key={category.id} className="group flex h-full flex-col rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-foreground/20">
+        {categories.map((category) => <Link href={category.path} key={category.id} className="card group flex h-full flex-col rounded-3xl p-6">
           <span className={`tool-icon tool-icon-${category.accent}`}><ToolIcon name={category.icon} /></span>
           <h3 className="mt-6 text-lg font-bold">{category.name}</h3>
           <p className="mt-2 flex-1 text-sm leading-6 text-muted-foreground">{category.description}</p>
@@ -74,9 +75,10 @@ export default function Home() {
       </Reveal>
     </section>
 
-    <section className="border-t border-border bg-surface py-20">
-      <div className="container grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
+    <section className="container pb-4">
+      <div className="panel grid gap-10 rounded-[2rem] p-6 sm:p-10 lg:grid-cols-[.8fr_1.2fr] lg:p-14">
         <div>
+          <span className="mb-6 grid size-12 place-items-center rounded-2xl bg-emerald-500/12 text-emerald-600 dark:text-emerald-400"><ShieldCheck className="size-6" aria-hidden="true" /></span>
           <h2 className="text-3xl font-semibold sm:text-4xl">Your files don&rsquo;t leave your computer</h2>
           <p className="mt-4 max-w-md leading-7 text-muted-foreground">Most sites like this upload whatever you give them to a server. ToolAura doesn&rsquo;t. The PDF, image and text work happens inside your browser tab, so there&rsquo;s nothing for us to store, share or lose.</p>
         </div>
@@ -91,7 +93,7 @@ export default function Home() {
 
 /** A worked example of the most common job, so the page shows what a tool does instead of describing it. */
 function ExampleCard() {
-  return <Link href="/image-tools/compress-image-to-20kb" className="hero-in group hidden w-[21rem] rotate-[1.5deg] rounded-2xl border border-border bg-surface p-5 shadow-[0_24px_50px_-28px_rgba(15,23,42,.4)] transition-transform duration-300 hover:rotate-0 lg:block">
+  return <Link href="/image-tools/compress-image-to-20kb" className="hero-in panel group hidden w-[21rem] rotate-[1.5deg] rounded-3xl p-6 shadow-(--shadow-lift)! transition-transform duration-300 hover:rotate-0 lg:block">
     <p className="text-xs font-medium text-muted-foreground">For example</p>
     <div className="mt-3 flex items-center gap-3"><span className="tool-icon tool-icon-violet !size-10"><ToolIcon name="ImageIcon" className="size-5" /></span><span><span className="block font-semibold">photo_for_form.jpg</span><span className="block text-xs text-muted-foreground">4032 × 3024 pixels</span></span></div>
     <div className="mt-6 flex items-end justify-between border-t border-dashed border-border pt-4"><span><span className="block text-xs text-muted-foreground">Before</span><span className="text-lg text-muted-foreground line-through decoration-1">3.8 MB</span></span><ArrowRight className="mb-1.5 size-4 text-muted-foreground" /><span className="text-right"><span className="block text-xs text-muted-foreground">After</span><span className="font-display text-3xl font-semibold text-emerald-600 dark:text-emerald-400">19 KB</span></span></div>
