@@ -1,0 +1,58 @@
+/** Plain-language explanation shown on each tool page, keyed by tool slug. Keep it true to what the tool really does. */
+export const toolDetails: Record<string, string> = {
+  // PDF
+  "merge-pdf": "Joins two or more PDF files into one. Use the arrows to set which file comes first; all of its pages are added, then the next file’s.",
+  "split-pdf": "Takes the pages you choose out of a PDF and saves them together as a new, smaller PDF. For example, 2-4 gives you only pages 2, 3 and 4.",
+  "compress-pdf": "Makes a PDF file smaller, which helps when an email or upload form has a size limit. Enter a target in KB; text stays sharp unless you choose the lower-quality option for a very small size.",
+  "jpg-to-pdf": "Puts your JPG or PNG pictures into a single PDF, one picture per page, in the order shown in the list. Handy for sending scanned or photographed documents.",
+  "word-to-pdf": "Turns a DOCX or TXT document into a PDF that looks the same on any device. Check the preview first, as complex Word layouts and non-English text files may not convert correctly.",
+  "pdf-to-jpg": "Saves PDF pages as JPG pictures. One page downloads as a single image and several pages download as a ZIP; type 1-z to convert every page.",
+  "rotate-pdf": "Turns sideways or upside-down pages the right way up. Only the pages listed in the box are turned, so type 1-z to rotate the whole document.",
+  "organize-pdf": "Changes the order of pages or removes some of them. Type the pages in the order you want, such as 3,1,2; any page you leave out is not included in the new file.",
+  "watermark-pdf": "Stamps your own words, such as CONFIDENTIAL or a company name, diagonally across every page. The watermark is added as a picture, so it cannot be selected like normal text.",
+  "protect-pdf": "Locks a PDF with a password so only people who know it can open the file. Keep the password safe, because it cannot be recovered.",
+  "unlock-pdf": "Removes the password from a PDF you are allowed to open, so you don’t have to type it every time. You must know the current password.",
+
+  // Image
+  "image-compressor": "Lowers a picture’s file size using a quality slider: less quality means a smaller file. The result is a JPG, so transparent areas become white.",
+  "image-size-reducer": "Shrinks a picture to fit under a file size you type in KB, and shows how much space you saved. The result is a JPG.",
+  "compress-image-to-20kb": "Brings a photo down to 20 KB or less in one click, a common limit on job, exam and admission forms. Very large photos may also be made smaller in width and height.",
+  "compress-image-to-50kb": "Brings a photo down to 50 KB or less while keeping the best quality that fits. Useful for online applications and profile photos.",
+  "compress-image-to-100kb": "Brings a photo down to 100 KB or less, which keeps good detail and still uploads or emails quickly.",
+  "background-remover": "Cuts out the person or object and deletes everything behind it, giving you a PNG with a transparent background. The first run downloads the cut-out model, so it takes longer.",
+  "image-resizer": "Changes a picture’s width and height in pixels. Keep the aspect ratio locked so the picture does not look stretched.",
+  "jpg-to-png": "Converts a JPG into the PNG format for apps or sites that ask for PNG. The file usually gets bigger, and no transparent background is created.",
+  "png-to-jpg": "Converts a PNG into a JPG, which is usually much smaller and works almost everywhere. Transparent areas become white.",
+  "webp-to-jpg": "Converts WebP pictures, often saved from websites, into JPG files that older apps and upload forms accept.",
+  "image-cropper": "Cuts away the outer edges of a picture. Choose how much to keep and slide the crop left, right, up or down; the shape stays the same as the original.",
+  "image-rotator": "Turns a picture by 90, 180 or 270 degrees, or mirrors it horizontally or vertically. Good for fixing sideways phone photos.",
+  "image-to-webp": "Converts pictures to WebP, a modern format that keeps good quality at a smaller size, which helps websites load faster.",
+  "image-watermark": "Writes your name or brand in the bottom-right corner of a picture so others know it is yours.",
+  "passport-photo": "Crops your photo to a passport or visa size and can place several copies on a 4 × 6 inch sheet for printing. It does not change the background, so take the photo against a plain one.",
+  "signature-resizer": "Cleans the paper background from a photo of your signature and resizes it to the exact pixel and KB limits that online forms ask for.",
+  "image-to-text": "Reads the printed words in a photo, scan or screenshot and gives you text you can copy and edit. Supports English, Urdu, Hindi and Arabic; clear images work best.",
+
+  // Text
+  "word-counter": "Tells you how many words, characters and lines your text has, and how long it takes to read. Useful for essays, posts and assignments with a word limit.",
+  "character-counter": "Counts every letter, number and symbol, both with and without spaces. Helpful for SMS, bios and titles that have a character limit.",
+  "uppercase-converter": "Changes all your text to CAPITAL LETTERS, so you don’t have to retype it.",
+  "lowercase-converter": "Changes all your text to small letters. Handy when something was typed with Caps Lock on.",
+  "title-case-converter": "Capitalises The First Letter of Words for headings, while keeping small words like “of” and “the” in lowercase.",
+  "remove-extra-spaces": "Tidies messy text by removing double spaces, spaces at the start or end of lines and repeated blank lines.",
+  "remove-duplicate-lines": "Deletes lines that appear more than once and keeps the first of each. Good for cleaning lists of names, emails or numbers.",
+  "text-reverser": "Flips your text so the last character comes first. For example, “hello” becomes “olleh”.",
+  "text-sorter": "Arranges your lines from A to Z, and puts numbers in their natural order so item 2 comes before item 10.",
+  "reading-time-calculator": "Estimates how long your text takes to read silently and to speak aloud. Useful for speeches, videos and blog posts.",
+
+  // Developer
+  "json-formatter": "Turns squashed, one-line JSON into neatly indented lines that are easy to read and check.",
+  "json-validator": "Checks whether your JSON is written correctly and, if it is not, tells you where the mistake is.",
+  "base64-encoder": "Turns text into Base64, a safe set of characters used to send data in code and emails. It is not encryption: anyone can decode it.",
+  "base64-decoder": "Turns a Base64 string back into the original readable text.",
+  "url-encoder": "Replaces spaces and special characters with codes such as %20, so a value can safely be placed inside a web address.",
+  "url-decoder": "Turns codes such as %20 in a link back into normal characters so you can read it.",
+  "uuid-generator": "Creates random unique IDs, up to 100 at a time, for database records, files or testing.",
+  "timestamp-converter": "Changes a Unix timestamp such as 1700000000 into a normal date and time, or a date back into a timestamp.",
+  "regex-tester": "Tries your search pattern on sample text and lists every match with its position, so you can fix the pattern before using it in code.",
+  "color-converter": "Changes a colour code between HEX, RGB and HSL, for use in design and CSS.",
+};
