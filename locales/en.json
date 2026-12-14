@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "siteTitle": "ToolAura — Free PDF, Image & Text Tools",
+    "siteDescription": "Free PDF, image, text and developer tools that run in your browser. No sign-up, and your files are never uploaded.",
+    "toolDescription": "{description} Use ToolAura's free {name} with clear controls, local processing where possible, and downloadable results."
+  },
+  "categories": {
+    "pdf": {
+      "name": "PDF Tools",
+      "shortName": "PDF",
+      "description": "Merge, split, convert, and refine PDF files securely."
+    },
+    "image": {
+      "name": "Image Tools",
+      "shortName": "Images",
+      "description": "Resize, compress, convert, crop, and polish images locally."
+    },
+    "text": {
+      "name": "Text Tools",
+      "shortName": "Text",
+      "description": "Count, clean, format, sort, and transform text instantly."
+    },
+    "developer": {
+      "name": "Developer Tools",
+      "shortName": "Developer",
+      "description": "Format, validate, encode, decode, test, and convert safely."
+    }
+  },
+  "tools": {
+    "merge-pdf": {
+      "name": "Merge PDF",
+      "description": "Combine multiple PDFs in the order you choose.",
+      "title": "Merge PDF | Free Online Tool"
+    },
+    "split-pdf": {
+      "name": "Split PDF",
+      "description": "Extract a page or custom range from a PDF.",
+      "title": "Split PDF | Free Online Tool"
+    },
+    "compress-pdf": {
+      "name": "Compress PDF",
+      "description": "Reduce supported PDF file sizes without false promises.",
+      "title": "Compress PDF | Free Online Tool"
+    },
+    "jpg-to-pdf": {
+      "name": "JPG to PDF",
+      "description": "Turn ordered JPG or PNG images into a PDF.",
+      "title": "JPG to PDF | Free Online Tool"
+    },
+    "word-to-pdf": {
+      "name": "Word to PDF",
+      "description": "Convert DOCX or text documents into a downloadable PDF.",
+      "title": "Word to PDF | Free Online Tool"
+    },
+    "pdf-to-jpg": {
+      "name": "PDF to JPG",
+      "description": "Render selected PDF pages as quality JPG images.",
+      "title": "PDF to JPG | Free Online Tool"
+    },
+    "rotate-pdf": {
+      "name": "Rotate PDF",
+      "description": "Rotate selected pages and save a corrected PDF.",
+      "title": "Rotate PDF | Free Online Tool"
+    },
+    "organize-pdf": {
+      "name": "Organize PDF",
+      "description": "Reorder or remove pages by entering a new page order.",
+      "title": "Organize PDF | Free Online Tool"
+    },
+    "watermark-pdf": {
+      "name": "Watermark PDF",
+      "description": "Add a configurable text watermark to PDF pages.",
+      "title": "Watermark PDF | Free Online Tool"
+    },
+    "protect-pdf": {
+      "name": "Protect PDF",
+      "description": "Encrypt a PDF with a password when supported.",
+      "title": "Protect PDF | Free Online Tool"
+    },
+    "unlock-pdf": {
+      "name": "Unlock PDF",
+      "description": "Remove supported protection from an authorized PDF.",
+      "title": "Unlock PDF | Free Online Tool"
+    },
+    "image-compressor": {
+      "name": "Image Compressor",
+      "description": "Reduce image size with a clear quality control.",
+      "title": "Image Compressor | Free Online Tool"
+    },
+    "image-size-reducer": {
+      "name": "Image Size Reducer",
+      "description": "Decrease image file size and compare the saved space.",
+      "title": "Image Size Reducer | Free Online Tool"
+    },
+    "compress-image-to-20kb": {
+      "name": "Compress Image to 20KB",
+      "description": "Shrink a photo to 20 KB or less for online forms.",
+      "title": "Compress Image to 20KB | Free Online Tool"
+    },
+    "compress-image-to-50kb": {
+      "name": "Compress Image to 50KB",
+      "description": "Shrink a photo to 50 KB or less with the best quality that fits.",
+      "title": "Compress Image to 50KB | Free Online Tool"
+    },
+    "compress-image-to-100kb": {
+      "name": "Compress Image to 100KB",
+      "description": "Shrink a photo to 100 KB or less for uploads and email.",
+      "title": "Compress Image to 100KB | Free Online Tool"
+    },
+    "background-remover": {
+      "name": "Background Remover",
+      "description": "Remove an image background locally and download a transparent PNG.",
+      "title": "Background Remover | Free Online Tool"
+    },
+    "image-resizer": {
+      "name": "Image Resizer",
+      "description": "Set exact dimensions while preserving aspect ratio.",
+      "title": "Image Resizer | Free Online Tool"
+    },
+    "jpg-to-png": {
+      "name": "JPG to PNG",
+      "description": "Convert JPG images to lossless PNG files.",
+      "title": "JPG to PNG | Free Online Tool"
+    },
+    "png-to-jpg": {
+      "name": "PNG to JPG",
+      "description": "Create compact JPG files from PNG images.",
+      "title": "PNG to JPG | Free Online Tool"
+    },
+    "webp-to-jpg": {
+      "name": "WebP to JPG",
+      "description": "Convert WebP images to widely supported JPG files.",
+      "title": "WebP to JPG | Free Online Tool"
+    },
+    "image-cropper": {
+      "name": "Image Cropper",
+      "description": "Crop an image precisely before downloading.",
+      "title": "Image Cropper | Free Online Tool"
+    },
+    "image-rotator": {
+      "name": "Image Rotator",
+      "description": "Rotate or flip images directly in your browser.",
+      "title": "Image Rotator | Free Online Tool"
+    },
+    "image-to-webp": {
+      "name": "Image to WebP",
+      "description": "Convert common images to efficient WebP format.",
+      "title": "Image to WebP | Free Online Tool"
+    },
+    "image-watermark": {
+      "name": "Image Watermark",
+      "description": "Add your own text to the corner of an image.",
+      "title": "Image Watermark | Free Online Tool"
+    },
+    "passport-photo": {
+      "name": "Passport Photo Maker",
+      "description": "Crop a photo to passport size and print multiple copies on one sheet.",
+      "title": "Passport Photo Maker | Free Online Tool"
+    },
+    "signature-resizer": {
+      "name": "Signature Resizer",
+      "description": "Clean, crop, and resize a signature for online forms.",
+      "title": "Signature Resizer | Free Online Tool"
+    },
+    "image-to-text": {
+      "name": "Image to Text",
+      "description": "Extract text from photos and scans with OCR.",
+      "title": "Image to Text | Free Online Tool"
+    },
+    "word-counter": {
+      "name": "Word Counter",
+      "description": "Count words, characters, lines, and reading time.",
+      "title": "Word Counter | Free Online Tool"
+    },
+    "character-counter": {
+      "name": "Character Counter",
+      "description": "Measure characters with and without spaces.",
+      "title": "Character Counter | Free Online Tool"
+    },
+    "uppercase-converter": {
+      "name": "Uppercase Converter",
+      "description": "Convert text to uppercase in one click.",
+      "title": "Uppercase Converter | Free Online Tool"
+    },
+    "lowercase-converter": {
+      "name": "Lowercase Converter",
+      "description": "Convert text to consistent lowercase.",
+      "title": "Lowercase Converter | Free Online Tool"
+    },
+    "title-case-converter": {
+      "name": "Title Case Converter",
+      "description": "Format headings in readable title case.",
+      "title": "Title Case Converter | Free Online Tool"
+    },
+    "remove-extra-spaces": {
+      "name": "Remove Extra Spaces",
+      "description": "Clean repeated spaces and blank lines.",
+      "title": "Remove Extra Spaces | Free Online Tool"
+    },
+    "remove-duplicate-lines": {
+      "name": "Remove Duplicate Lines",
+      "description": "Keep one copy of every unique line.",
+      "title": "Remove Duplicate Lines | Free Online Tool"
+    },
+    "text-reverser": {
+      "name": "Text Reverser",
+      "description": "Flip text so the last character comes first.",
+      "title": "Text Reverser | Free Online Tool"
+    },
+    "text-sorter": {
+      "name": "Text Sorter",
+      "description": "Sort lines alphabetically or numerically.",
+      "title": "Text Sorter | Free Online Tool"
+    },
+    "reading-time-calculator": {
+      "name": "Reading Time",
+      "description": "Estimate reading and speaking duration.",
+      "title": "Reading Time | Free Online Tool"
+    },
+    "json-formatter": {
+      "name": "JSON Formatter",
+      "description": "Format minified JSON into readable structure.",
+      "title": "JSON Formatter | Free Online Tool"
+    },
+    "json-validator": {
+      "name": "JSON Validator",
+      "description": "Find JSON syntax errors with useful feedback.",
+      "title": "JSON Validator | Free Online Tool"
+    },
+    "base64-encoder": {
+      "name": "Base64 Encoder",
+      "description": "Encode UTF-8 text safely as Base64.",
+      "title": "Base64 Encoder | Free Online Tool"
+    },
+    "base64-decoder": {
+      "name": "Base64 Decoder",
+      "description": "Decode Base64 back into readable text.",
+      "title": "Base64 Decoder | Free Online Tool"
+    },
+    "url-encoder": {
+      "name": "URL Encoder",
+      "description": "Encode text for safe use in URLs.",
+      "title": "URL Encoder | Free Online Tool"
+    },
+    "url-decoder": {
+      "name": "URL Decoder",
+      "description": "Decode percent-encoded URL text.",
+      "title": "URL Decoder | Free Online Tool"
+    },
+    "uuid-generator": {
+      "name": "UUID Generator",
+      "description": "Generate secure RFC 4122 version 4 identifiers.",
+      "title": "UUID Generator | Free Online Tool"
+    },
+    "timestamp-converter": {
+      "name": "Timestamp Converter",
+      "description": "Convert Unix timestamps and readable dates.",
+      "title": "Timestamp Converter | Free Online Tool"
+    },
+    "regex-tester": {
+      "name": "Regex Tester",
+      "description": "Test regular expressions without executing code.",
+      "title": "Regex Tester | Free Online Tool"
+    },
+    "color-converter": {
+      "name": "Color Converter",
+      "description": "Convert colors across HEX, RGB, and HSL.",
+      "title": "Color Converter | Free Online Tool"
+    }
+  },
+  "details": {
+    "merge-pdf": "Joins two or more PDF files into one. Use the arrows to set which file comes first; all of its pages are added, then the next file’s.",
+    "split-pdf": "Takes the pages you choose out of a PDF and saves them together as a new, smaller PDF. For example, 2-4 gives you only pages 2, 3 and 4.",
+    "compress-pdf": "Makes a PDF file smaller, which helps when an email or upload form has a size limit. Enter a target in KB; text stays sharp unless you choose the lower-quality option for a very small size.",
+    "jpg-to-pdf": "Puts your JPG or PNG pictures into a single PDF, one picture per page, in the order shown in the list. Handy for sending scanned or photographed documents.",
+    "word-to-pdf": "Turns a DOCX or TXT document into a PDF that looks the same on any device. Check the preview first, as complex Word layouts and non-English text files may not convert correctly.",
+    "pdf-to-jpg": "Saves PDF pages as JPG pictures. One page downloads as a single image and several pages download as a ZIP; type 1-z to convert every page.",
+    "rotate-pdf": "Turns sideways or upside-down pages the right way up. Only the pages listed in the box are turned, so type 1-z to rotate the whole document.",
+    "organize-pdf": "Changes the order of pages or removes some of them. Type the pages in the order you want, such as 3,1,2; any page you leave out is not included in the new file.",
+    "watermark-pdf": "Stamps your own words, such as CONFIDENTIAL or a company name, diagonally across every page. The watermark is added as a picture, so it cannot be selected like normal text.",
+    "protect-pdf": "Locks a PDF with a password so only people who know it can open the file. Keep the password safe, because it cannot be recovered.",
+    "unlock-pdf": "Removes the password from a PDF you are allowed to open, so you don’t have to type it every time. You must know the current password.",
+    "image-compressor": "Lowers a picture’s file size using a quality slider: less quality means a smaller file. The result is a JPG, so transparent areas become white.",
+    "image-size-reducer": "Shrinks a picture to fit under a file size you type in KB, and shows how much space you saved. The result is a JPG.",
+    "compress-image-to-20kb": "Brings a photo down to 20 KB or less in one click, a common limit on job, exam and admission forms. Very large photos may also be made smaller in width and height.",
+    "compress-image-to-50kb": "Brings a photo down to 50 KB or less while keeping the best quality that fits. Useful for online applications and profile photos.",
+    "compress-image-to-100kb": "Brings a photo down to 100 KB or less, which keeps good detail and still uploads or emails quickly.",
+    "background-remover": "Cuts out the person or object and deletes everything behind it, giving you a PNG with a transparent background. The first run downloads the cut-out model, so it takes longer.",
+    "image-resizer": "Changes a picture’s width and height in pixels. Keep the aspect ratio locked so the picture does not look stretched.",
+    "jpg-to-png": "Converts a JPG into the PNG format for apps or sites that ask for PNG. The file usually gets bigger, and no transparent background is created.",
+    "png-to-jpg": "Converts a PNG into a JPG, which is usually much smaller and works almost everywhere. Transparent areas become white.",
+    "webp-to-jpg": "Converts WebP pictures, often saved from websites, into JPG files that older apps and upload forms accept.",
+    "image-cropper": "Cuts away the outer edges of a picture. Choose how much to keep and slide the crop left, right, up or down; the shape stays the same as the original.",
+    "image-rotator": "Turns a picture by 90, 180 or 270 degrees, or mirrors it horizontally or vertically. Good for fixing sideways phone photos.",
+    "image-to-webp": "Converts pictures to WebP, a modern format that keeps good quality at a smaller size, which helps websites load faster.",
+    "image-watermark": "Writes your name or brand in the bottom-right corner of a picture so others know it is yours.",
+    "passport-photo": "Crops your photo to a passport or visa size and can place several copies on a 4 × 6 inch sheet for printing. It does not change the background, so take the photo against a plain one.",
+    "signature-resizer": "Cleans the paper background from a photo of your signature and resizes it to the exact pixel and KB limits that online forms ask for.",
+    "image-to-text": "Reads the printed words in a photo, scan or screenshot and gives you text you can copy and edit. Supports English, Urdu, Hindi and Arabic; clear images work best.",
+    "word-counter": "Tells you how many words, characters and lines your text has, and how long it takes to read. Useful for essays, posts and assignments with a word limit.",
+    "character-counter": "Counts every letter, number and symbol, both with and without spaces. Helpful for SMS, bios and titles that have a character limit.",
+    "uppercase-converter": "Changes all your text to CAPITAL LETTERS, so you don’t have to retype it.",
+    "lowercase-converter": "Changes all your text to small letters. Handy when something was typed with Caps Lock on.",
+    "title-case-converter": "Capitalises The First Letter of Words for headings, while keeping small words like “of” and “the” in lowercase.",
+    "remove-extra-spaces": "Tidies messy text by removing double spaces, spaces at the start or end of lines and repeated blank lines.",
+    "remove-duplicate-lines": "Deletes lines that appear more than once and keeps the first of each. Good for cleaning lists of names, emails or numbers.",
+    "text-reverser": "Flips your text so the last character comes first. For example, “hello” becomes “olleh”.",
+    "text-sorter": "Arranges your lines from A to Z, and puts numbers in their natural order so item 2 comes before item 10.",
+    "reading-time-calculator": "Estimates how long your text takes to read silently and to speak aloud. Useful for speeches, videos and blog posts.",
+    "json-formatter": "Turns squashed, one-line JSON into neatly indented lines that are easy to read and check.",
+    "json-validator": "Checks whether your JSON is written correctly and, if it is not, tells you where the mistake is.",
+    "base64-encoder": "Turns text into Base64, a safe set of characters used to send data in code and emails. It is not encryption: anyone can decode it.",
+    "base64-decoder": "Turns a Base64 string back into the original readable text.",
+    "url-encoder": "Replaces spaces and special characters with codes such as %20, so a value can safely be placed inside a web address.",
+    "url-decoder": "Turns codes such as %20 in a link back into normal characters so you can read it.",
+    "uuid-generator": "Creates random unique IDs, up to 100 at a time, for database records, files or testing.",
+    "timestamp-converter": "Changes a Unix timestamp such as 1700000000 into a normal date and time, or a date back into a timestamp.",
+    "regex-tester": "Tries your search pattern on sample text and lists every match with its position, so you can fix the pattern before using it in code.",
+    "color-converter": "Changes a colour code between HEX, RGB and HSL, for use in design and CSS."
+  },
+  "nav": {
+    "primary": "Primary navigation",
+    "mobile": "Mobile navigation",
+    "searchShort": "Search tools…",
+    "searchCount": "Search {count} tools…",
+    "searchLabel": "Search tools",
+    "allTools": "All tools",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "browseAll": "Browse all {count}",
+    "toolsCount": "{count} tools",
+    "popular": "Popular",
+    "toggleTheme": "Toggle color theme",
+    "logo": "ToolAura home",
+    "language": "Language"
+  },
+  "search": {
+    "placeholder": "Search {count} tools…",
+    "label": "Search tools",
+    "matching": "Matching tools",
+    "clear": "Clear search",
+    "noMatch": "No tools match “{query}”.",
+    "noMatchHint": "No tools match “{query}”. Try a word like “pdf”, “resize”, or “json”.",
+    "results": "{count, plural, one {# result} other {# results}}",
+    "popular": "Popular tools",
+    "tools": "Tools",
+    "navigate": "navigate",
+    "open": "open",
+    "close": "close"
+  },
+  "footer": {
+    "askTitle": "Missing a tool you need?",
+    "askText": "Tell us what you were trying to do, and we’ll look at adding it.",
+    "searchTools": "Search tools",
+    "suggest": "Suggest a tool",
+    "blurb": "Free browser tools for the small file jobs that come up every day. No accounts, no uploads.",
+    "categories": "Categories",
+    "popular": "Popular",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "disclaimer": "Disclaimer",
+    "copyright": "© 2026 ToolAura",
+    "backToTop": "Back to top"
+  },
+  "home": {
+    "kicker": "{count} free tools. No account needed.",
+    "heroFirst": "Merge a PDF,",
+    "heroMarked": "shrink a photo",
+    "heroComma": ",",
+    "heroLast": "fix some text.",
+    "subtitle": "Simple tools that run right in your browser. Your files stay on your device, and there’s nothing to sign up for.",
+    "trySearch": "Try “20kb”, “merge” or “passport”.",
+    "mostUsed": "Most used",
+    "browseEverything": "Browse everything",
+    "marquee": "Browse all tools",
+    "jobsTitle": "What people use it for",
+    "jobsText": "Most visits are one quick job. If yours is on this list, it’s one click away.",
+    "jobs": {
+      "photo20": "Getting a photo under 20 KB for a job or admission form",
+      "merge": "Joining scanned pages into one PDF",
+      "passport": "Making passport-size photos to print at home",
+      "signature": "Resizing a signature for an online application",
+      "word": "Turning a Word file into a PDF before sending it",
+      "ocr": "Copying text out of a screenshot or a photo of a page"
+    },
+    "byType": "Browse by type",
+    "privacyTitle": "Your files don’t leave your computer",
+    "privacyText": "Most sites like this upload whatever you give them to a server. ToolAura doesn’t. The PDF, image and text work happens inside your browser tab, so there’s nothing for us to store, share or lose.",
+    "questions": "Questions",
+    "faq": {
+      "q1": "Is it really free?",
+      "a1": "Yes. There's no sign-up, no trial and no daily limit.",
+      "q2": "Do you upload my files?",
+      "a2": "No. The work happens inside your browser tab, so your files stay on your computer or phone. Image to Text and Background Remover download a helper file the first time you use them, but your image still isn't sent anywhere.",
+      "q3": "Why didn't my file get smaller?",
+      "a3": "Some files are already about as small as they can get without looking worse. When that happens, the tool tells you instead of handing back a blurrier copy.",
+      "q4": "Does it work on a phone?",
+      "a4": "Yes. Very large PDFs or photos can be slow on older phones, since the phone is doing the work."
+    },
+    "example": {
+      "label": "For example",
+      "file": "photo_for_form.jpg",
+      "pixels": "4032 × 3024 pixels",
+      "before": "Before",
+      "beforeSize": "3.8 MB",
+      "after": "After",
+      "afterSize": "19 KB"
+    }
+  },
+  "category": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "intro": "{description} {count} tools, all free.",
+    "allHeading": "All {name} tools"
+  },
+  "toolPage": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "badge": "Runs in your browser. Free, no sign-up.",
+    "what": "What this tool does",
+    "how": "How it works",
+    "step1": "Pick your file, or paste your text.",
+    "step2": "Change the settings if you need to. The defaults are fine for most people.",
+    "step3": "Download or copy the result. Nothing is kept on our side.",
+    "questions": "Questions",
+    "freeQ": "Is {name} free?",
+    "freeA": "Yes, completely. You don’t need an account either.",
+    "keepQ": "Do you keep a copy of my file?",
+    "keepA": "No. Your file is handled inside your browser and never sent to us, so there’s nothing to keep.",
+    "downloadQ": "Can I download the result?",
+    "downloadA": "Yes. File tools give you a download, and text tools let you copy the result or save it as a file.",
+    "more": "More {lower} tools"
+  },
+  "about": {
+    "title": "About",
+    "description": "Why ToolAura exists: free file tools that run in your browser, with no sign-up and no uploads.",
+    "heading": "Why ToolAura exists",
+    "intro": "Small file jobs shouldn't need an account, an upload or a watermark.",
+    "startTitle": "How it started",
+    "startText": "You need to merge two PDFs, or get a photo under 50 KB for a form, and every site you find wants you to upload the file, sign up, or live with a watermark. ToolAura is the set of tools we wanted to use instead: free, quick, and running in your own browser.",
+    "careTitle": "What we care about",
+    "care1": "Your files stay on your device. Nothing is uploaded to us.",
+    "care2": "If a tool can’t do something well, it should say so instead of pretending.",
+    "care3": "It should work on an older phone as well as on a laptop.",
+    "care4": "Errors should be written in plain words."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Contact the ToolAura team about feedback, issues, or privacy questions.",
+    "heading": "Get in touch",
+    "intro": "Found a bug, want a new tool, or have a question about privacy? Send us an email.",
+    "emailTitle": "Email",
+    "noEmail": "The site owner has not configured a public contact address yet. Set <code>CONTACT_EMAIL</code> before launch to enable this contact method.",
+    "reportTitle": "Reporting a problem",
+    "reportText": "If something broke, tell us which tool, which browser and device, and what you did just before. Please don’t attach private documents."
+  },
+  "faqPage": {
+    "title": "Frequently Asked Questions",
+    "description": "Answers about ToolAura accounts, privacy, file handling, and downloads.",
+    "heading": "FAQ",
+    "intro": "Short answers to the things people ask most.",
+    "q1": "Do I need an account?",
+    "a1": "No. Open a tool and use it.",
+    "q2": "Where are my files processed?",
+    "a2": "Inside your browser, on your own device. They aren't uploaded to us.",
+    "q3": "Do you keep any of my files?",
+    "a3": "No. Since nothing is uploaded, there's nothing for us to keep.",
+    "q4": "How do I get my result?",
+    "a4": "File tools give you a download. Text tools let you copy the result or save it as a .txt file.",
+    "q5": "Does it work on a phone?",
+    "a5": "Yes. Very large files can be slow on older phones, because the phone is doing the work."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "How ToolAura is designed to handle files, text, analytics, and third-party services.",
+    "heading": "Privacy Policy",
+    "intro": "This launch-ready template must be reviewed and customized by the site owner for the services enabled in production.",
+    "h1": "Files and text",
+    "p1": "ToolAura is designed to process content locally in the browser whenever possible. Local processing means the selected content does not need to leave your device. Tools that require server processing should state this before you proceed.",
+    "h2": "Temporary processing",
+    "p2": "If a feature requires a server, content should be held only long enough to complete the request and then removed automatically. Private document contents should not be written to application logs.",
+    "h3": "Preferences and analytics",
+    "p3": "Non-sensitive preferences such as theme may be stored on your device. Before enabling analytics, advertising, or consent tools, the owner must update this policy with the actual providers, purposes, retention periods, and user choices.",
+    "h4": "Contact",
+    "p4": "Privacy questions can be sent through the contact method configured on the Contact page."
+  },
+  "terms": {
+    "title": "Terms and Conditions",
+    "description": "Terms governing the use of ToolAura online tools.",
+    "heading": "Terms and Conditions",
+    "intro": "These general terms are a starting point and should be reviewed for the owner’s jurisdiction before public launch.",
+    "h1": "Acceptable use",
+    "p1": "Use ToolAura only with content you are authorized to process. Do not use the service to violate laws, rights, security controls, or the availability of the platform.",
+    "h2": "Your content",
+    "p2": "You retain responsibility for the files and text you provide and for reviewing any generated output before relying on it.",
+    "h3": "Availability",
+    "p3": "Features may change or be temporarily unavailable. ToolAura does not promise that every result will be suitable for every legal, financial, medical, or professional purpose.",
+    "h4": "Third-party services",
+    "p4": "Optional analytics, advertising, or hosting providers may have their own terms when those services are enabled."
+  },
+  "disclaimer": {
+    "title": "Disclaimer",
+    "description": "Important limitations for ToolAura outputs and informational content.",
+    "heading": "Disclaimer",
+    "intro": "ToolAura provides general-purpose utilities, not professional advice or guaranteed outcomes.",
+    "h1": "Review every result",
+    "p1": "File conversions, compression, and text transformations may introduce errors or formatting changes. Keep an original copy and verify the output before using it.",
+    "h2": "Important documents",
+    "p2": "Do not rely on a converted or modified file as the only copy of legal, financial, medical, or other important information.",
+    "h3": "Browser compatibility",
+    "p3": "Results can vary with browser capabilities, available device memory, and the structure of the source file."
+  },
+  "ui": {
+    "copy": "Copy result",
+    "copied": "Copied",
+    "download": "Download .{ext}",
+    "startOver": "Start over",
+    "errorTitle": "Could not process this input",
+    "result": "Result",
+    "processed": "Processed and ready to use",
+    "codeOutput": "Code output",
+    "textOutput": "Text output",
+    "dateTime": "DATE & TIME",
+    "matches": "MATCHES",
+    "color": "COLOR",
+    "targetTooSmall": "This target size is too small for the selected image. Try a slightly larger value.",
+    "encodeFail": "The browser could not encode this image.",
+    "resizeFail": "Canvas resizing is unavailable in this browser.",
+    "canvasFail": "Canvas is unavailable in this browser."
+  },
+  "text": {
+    "label": "Your text",
+    "placeholder": "Paste or type text here…",
+    "stats": "<b>{words}</b> words · <b>{chars}</b> characters · <b>{lines}</b> lines",
+    "process": "Process text",
+    "meta": "{count} characters in result",
+    "wordCounter": "Words: {words}\nCharacters: {chars}\nCharacters without spaces: {noSpaces}\nLines: {lines}\nEstimated reading time: {minutes} min",
+    "characterCounter": "Characters: {chars}\nWithout spaces: {noSpaces}\nWords: {words}\nLines: {lines}",
+    "readingTime": "Words: {words}\nReading time (225 wpm): {readMin} min {readSec} sec\nSpeaking time (130 wpm): {speakMin} min {speakSec} sec",
+    "titleAnalysis": "Text analysis complete",
+    "titleDuplicates": "Duplicate lines removed",
+    "titleSpacing": "Spacing cleaned",
+    "titleSorted": "Sorted text",
+    "titleConverted": "Converted text"
+  },
+  "developer": {
+    "regexLabel": "Regular expression",
+    "regexPlaceholder": "e.g. \\\\b[A-Z]\\\\w+",
+    "flags": "Flags",
+    "testText": "Test text",
+    "howMany": "How many UUIDs?",
+    "colorValue": "Color value",
+    "input": "Input",
+    "valuePlaceholder": "Enter value here…",
+    "colorPlaceholder": "#4F46E5, rgb(79, 70, 229), or hsl(243, 75%, 59%)",
+    "validate": "Validate JSON",
+    "test": "Test regex",
+    "process": "Process input",
+    "errorRgb": "RGB channels must be between 0 and 255.",
+    "errorHsl": "HSL saturation and lightness must be between 0% and 100%.",
+    "errorColor": "Enter HEX, rgb(…), or hsl(…) color notation.",
+    "errorDate": "Enter a valid Unix timestamp or date.",
+    "errorGeneric": "Unable to process this input.",
+    "timestamp": "ISO: {iso}\nLocal: {local}\nUnix seconds: {seconds}\nUnix milliseconds: {milliseconds}",
+    "match": "{number}. “{match}” at index {index}",
+    "noMatches": "No matches found.",
+    "titleValid": "Valid JSON",
+    "titleFormatted": "Formatted JSON",
+    "titleRegex": "Regex test complete",
+    "titleUuid": "UUIDs generated",
+    "titleColor": "Converted color values",
+    "titleDecoded": "Decoded result",
+    "titleEncoded": "Encoded result",
+    "titleConverted": "Converted result",
+    "metaValid": "Syntax is valid and parsed successfully",
+    "metaLines": "{count, plural, one {# result line} other {# result lines}}",
+    "metaUuid": "{count, plural, one {# identifier generated} other {# identifiers generated}}",
+    "metaChars": "{count} characters in output"
+  },
+  "pdf": {
+    "onlyImages": "Only JPG and PNG images are supported.",
+    "onlyPdf": "Only PDF files are supported.",
+    "tooBig": "{name} is larger than the 50 MB per-file limit.",
+    "chooseFile": "Choose a file",
+    "chooseFiles": "Choose files",
+    "acceptImages": "JPG or PNG · up to 50 MB each · processed locally",
+    "acceptPdf": "PDF · up to 50 MB each · processed locally",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "remove": "Remove",
+    "pageOrder": "New page order",
+    "pageSelection": "Page selection",
+    "rangePlaceholder": "1-3,5 or z-1",
+    "rangeHint": "Examples: 1-3,5 · z means last page · z-1 reverses all pages",
+    "targetLabel": "Target size (KB)",
+    "targetPlaceholder": "e.g. 500",
+    "targetHint": "1 MB = 1024 KB. Text stays sharp and pictures stay in good quality, so very small sizes may not be reachable.",
+    "rotation": "Rotation",
+    "cw90": "90° clockwise",
+    "r180": "180°",
+    "cw270": "270° clockwise",
+    "watermarkText": "Watermark text",
+    "watermarkDefault": "CONFIDENTIAL",
+    "opacity": "Opacity",
+    "newPassword": "New password",
+    "currentPassword": "Current password",
+    "jpgQuality": "JPG quality",
+    "processing": "Processing locally…",
+    "process": "Process PDF",
+    "download": "Download result",
+    "clear": "Clear",
+    "ready": "Result ready to download",
+    "shortfall": "<strong>The file is {size}, above your {target} KB.</strong> The download above keeps good quality. If the exact size matters more, make it smaller with lower quality.",
+    "makeUnder": "Make it under {target} KB",
+    "mergeMin": "Choose at least two PDF files to merge.",
+    "targetMin": "Enter a target size of at least 1 KB, or leave it empty.",
+    "originalKept": "Original kept: it is already under {size}.",
+    "saved": "Saved {size} ({percent}%).",
+    "efficient": "This PDF is already efficiently encoded, so the original was kept.",
+    "restricted": "{summary} This PDF has security restrictions, so it cannot be made smaller. Use Unlock PDF with its password first, then compress it.",
+    "missed": "{summary} It could not reach {size} without spoiling the quality.",
+    "flattened": "{summary} Pages were saved as images to reach your size, so text can no longer be selected.",
+    "lowered": "{summary} Picture quality was lowered to reach your size; text is still sharp.",
+    "localRender": "Pages were rendered locally in your browser.",
+    "enterWatermark": "Enter the watermark text.",
+    "passwordMin": "Use a password with at least 4 characters.",
+    "protected": "AES-256 password protection was applied locally using QPDF.",
+    "enterPassword": "Enter the current PDF password.",
+    "unlocked": "Password protection was removed after successful authentication.",
+    "unavailable": "This PDF operation is unavailable.",
+    "unable": "Unable to process this PDF.",
+    "pictureFail": "Could not encode a picture.",
+    "renderFail": "Canvas rendering is unavailable.",
+    "pageFail": "Could not encode page.",
+    "ranges": "Use page ranges like 1-3,5.",
+    "outside": "The page selection is outside this document.",
+    "conversionFail": "Canvas conversion is unavailable in this browser.",
+    "pngFail": "The PNG image could not be converted to JPEG.",
+    "smallest": "This PDF cannot be made that small. The smallest possible is about {size}."
+  },
+  "image": {
+    "wrongType": "Choose a JPG, PNG, or WebP image.",
+    "tooBig": "The maximum supported image size is 25 MB.",
+    "decode": "This image could not be decoded by your browser.",
+    "targetRange": "Enter a target size between 1 KB and 25,600 KB.",
+    "unable": "Unable to process this image.",
+    "bgInfo": "The removal model downloads on first use, then processes the image on your device. Detailed hair and transparent objects may need manual editing afterward.",
+    "choose": "Choose or drop an image",
+    "accepts": "JPG, PNG, or WebP · maximum 25 MB",
+    "original": "Original",
+    "result": "Result",
+    "processToPreview": "Process to preview",
+    "noResult": "No result yet",
+    "previewAlt": "{title} preview",
+    "width": "Width",
+    "height": "Height",
+    "lock": "Lock aspect ratio",
+    "quality": "Quality",
+    "presetNote": "The result will be <strong>{kb} KB or smaller</strong> as a JPG, keeping the highest quality that fits. Very large photos are scaled down only if needed.",
+    "targetLabel": "Target output size (KB)",
+    "targetHint": "The result will stay at or below this size while preserving the highest possible quality.",
+    "rotation": "Rotation",
+    "noRotation": "No rotation",
+    "cw90": "90° clockwise",
+    "r180": "180°",
+    "cw270": "270° clockwise",
+    "flipX": "Flip horizontally",
+    "flipY": "Flip vertically",
+    "cropSize": "Crop size",
+    "cropX": "Horizontal position",
+    "cropY": "Vertical position",
+    "watermarkText": "Watermark text",
+    "watermarkDefault": "© ToolAura",
+    "preparing": "Preparing model and removing background… {progress}",
+    "removing": "Removing background…",
+    "processing": "Processing…",
+    "removeBackground": "Remove background",
+    "process": "Process image",
+    "download": "Download",
+    "clear": "Clear",
+    "ready": "Image ready to download",
+    "originalKept": "original kept, it is already under the {size} target",
+    "sizeDetails": "{width} × {height}px · {quality}% quality · target {size}",
+    "smaller": "{percent}% smaller",
+    "compact": "Already compact"
+  },
+  "passport": {
+    "preset35": "35 × 45 mm — UK, EU and many other countries",
+    "preset51": "2 × 2 in (51 × 51 mm) — US and US-style visas",
+    "preset33": "33 × 48 mm — China",
+    "preset50": "50 × 70 mm — Canada",
+    "presetCustom": "Custom size (mm)",
+    "info": "Use a front-facing photo against a plain, light background. Requirements differ between countries and offices, so always check the official size, head-height, and background rules before printing or uploading.",
+    "choose": "Choose a photo",
+    "accepts": "JPG, PNG, or WebP · maximum 25 MB · processed locally",
+    "wrongType": "Choose a JPG, PNG, or WebP photo.",
+    "tooBig": "The maximum supported photo size is 25 MB.",
+    "decode": "This photo could not be decoded by your browser.",
+    "createFail": "The photo could not be created.",
+    "sheetFail": "The print sheet could not be created.",
+    "sheetTooLarge": "This photo size is too large for a 4 × 6 inch sheet.",
+    "previewLabel": "Passport photo preview",
+    "dimensions": "{width} × {height}px · {widthMm} × {heightMm} mm",
+    "guideSuffix": " · keep the face inside the guide",
+    "photoSize": "Photo size",
+    "widthMm": "Width (mm)",
+    "heightMm": "Height (mm)",
+    "range": "Width and height must be between 10 and 100 mm.",
+    "zoom": "Zoom",
+    "posX": "Horizontal position",
+    "posY": "Vertical position",
+    "maxKb": "Maximum file size (KB)",
+    "noLimit": "No limit",
+    "maxHint": "For online forms, e.g. 50 or 100",
+    "guide": "Show face guide (preview only)",
+    "download": "Download photo",
+    "sheet": "Download 4 × 6 print sheet",
+    "clear": "Clear",
+    "downloaded": "Downloaded",
+    "details": "{widthMm} × {heightMm} mm · {width} × {height}px at {dpi} DPI",
+    "reduced": "{width} × {height}px (reduced to fit {kb} KB)",
+    "sheetDetails": "{copies} copies on a 4 × 6 inch sheet at {dpi} DPI. Print at 100% scale"
+  },
+  "signature": {
+    "presetCustom": "Custom size (px)",
+    "wrongType": "Choose a JPG, PNG, or WebP image of your signature.",
+    "tooBig": "The maximum supported image size is 25 MB.",
+    "decode": "This image could not be decoded by your browser.",
+    "createFail": "The signature could not be created.",
+    "info": "Sign on plain white paper with a dark pen, then take a straight, well-lit photo. Check the exact pixel size and file-size limit required by your form.",
+    "choose": "Choose a signature photo or scan",
+    "accepts": "JPG, PNG, or WebP · maximum 25 MB · processed locally",
+    "previewLabel": "Signature preview",
+    "actualSize": "Actual output size: {width} × {height}px",
+    "outputSize": "Output size",
+    "width": "Width (px)",
+    "height": "Height (px)",
+    "range": "Width must be 20–3000 px and height 10–3000 px.",
+    "format": "Format",
+    "jpg": "JPG (white background)",
+    "png": "PNG (transparent background)",
+    "maxKb": "Maximum file size (KB)",
+    "noLimit": "No limit",
+    "ink": "Ink color",
+    "inkOriginal": "Keep original",
+    "inkBlack": "Black",
+    "inkBlue": "Blue",
+    "cleanupStrength": "Background cleanup strength",
+    "cleanupHint": "Increase if paper shadows remain; decrease if thin strokes disappear.",
+    "cleanup": "Clean paper background",
+    "trim": "Trim empty space",
+    "download": "Download signature",
+    "clear": "Clear",
+    "downloaded": "Signature downloaded",
+    "details": "{width} × {height}px · {format}",
+    "reduced": "{width} × {height}px (reduced to fit {kb} KB) · JPG"
+  },
+  "ocr": {
+    "eng": "English",
+    "urd": "Urdu",
+    "engUrd": "English + Urdu",
+    "hin": "Hindi",
+    "ara": "Arabic",
+    "loadingCore": "Loading OCR engine",
+    "starting": "Starting OCR engine",
+    "languageData": "Downloading language data",
+    "preparing": "Preparing",
+    "reading": "Reading text",
+    "working": "Working",
+    "wrongType": "Choose a JPG, PNG, or WebP image.",
+    "tooBig": "The maximum supported image size is 20 MB.",
+    "noText": "No readable text was found. Try a sharper, well-lit image with larger text.",
+    "failed": "Text could not be extracted from this image.",
+    "info": "The OCR engine and language data download on first use, then your image is read on your device and is not uploaded. Printed text works best; handwriting and stylized fonts may not be recognized accurately.",
+    "choose": "Choose an image with text",
+    "accepts": "JPG, PNG, or WebP · maximum 20 MB · processed locally",
+    "image": "Image",
+    "previewAlt": "Selected image preview",
+    "language": "Text language",
+    "extracting": "Extracting…",
+    "extract": "Extract text",
+    "clear": "Clear",
+    "title": "Text extracted",
+    "meta": "{count} characters · {confidence}% average confidence"
+  },
+  "word": {
+    "wrongType": "Choose a DOCX or TXT document. Legacy .doc files are not supported.",
+    "tooBig": "The maximum document size is 15 MB.",
+    "previewFail": "This document could not be previewed.",
+    "generateFail": "The PDF could not be generated.",
+    "pageFail": "Document page rendering is unavailable in this browser.",
+    "info": "DOCX layout is rendered in your browser and converted page by page. Complex Word features may look slightly different, so review the preview before downloading.",
+    "choose": "Choose a Word or text document",
+    "accepts": "DOCX or TXT · maximum 15 MB",
+    "placeholder": "Document preview will appear here",
+    "preparing": "Preparing…",
+    "convert": "Convert to PDF",
+    "download": "Download PDF",
+    "clear": "Clear",
+    "ready": "PDF ready to download"
+  }
+}

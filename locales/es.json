@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "siteTitle": "ToolAura — Herramientas gratis de PDF, imagen y texto",
+    "siteDescription": "Herramientas gratis de PDF, imagen, texto y programación que funcionan en tu navegador. Sin registro y sin subir tus archivos.",
+    "toolDescription": "{description} Usa {name} gratis en ToolAura: controles claros, procesamiento en tu dispositivo siempre que es posible y resultados para descargar."
+  },
+  "categories": {
+    "pdf": {
+      "name": "Herramientas PDF",
+      "shortName": "PDF",
+      "description": "Une, divide, convierte y mejora archivos PDF de forma segura."
+    },
+    "image": {
+      "name": "Herramientas de imagen",
+      "shortName": "Imagen",
+      "description": "Cambia el tamaño, comprime, convierte, recorta y retoca imágenes en tu dispositivo."
+    },
+    "text": {
+      "name": "Herramientas de texto",
+      "shortName": "Texto",
+      "description": "Cuenta, limpia, formatea, ordena y transforma texto al instante."
+    },
+    "developer": {
+      "name": "Herramientas para programadores",
+      "shortName": "Código",
+      "description": "Formatea, valida, codifica, decodifica, prueba y convierte con seguridad."
+    }
+  },
+  "tools": {
+    "merge-pdf": {
+      "name": "Unir PDF",
+      "description": "Combina varios PDF en el orden que elijas.",
+      "title": "Unir PDF online gratis"
+    },
+    "split-pdf": {
+      "name": "Dividir PDF",
+      "description": "Extrae una página o un rango de un PDF.",
+      "title": "Dividir PDF online gratis"
+    },
+    "compress-pdf": {
+      "name": "Comprimir PDF",
+      "description": "Reduce el tamaño de un PDF sin falsas promesas.",
+      "title": "Comprimir PDF online gratis"
+    },
+    "jpg-to-pdf": {
+      "name": "Convertir JPG a PDF",
+      "description": "Convierte imágenes JPG o PNG ordenadas en un PDF.",
+      "title": "Convertir JPG a PDF gratis"
+    },
+    "word-to-pdf": {
+      "name": "Convertir Word a PDF",
+      "description": "Convierte documentos DOCX o TXT en un PDF descargable.",
+      "title": "Convertir Word a PDF gratis"
+    },
+    "pdf-to-jpg": {
+      "name": "Convertir PDF a JPG",
+      "description": "Convierte las páginas de un PDF en imágenes JPG de calidad.",
+      "title": "Convertir PDF a JPG gratis"
+    },
+    "rotate-pdf": {
+      "name": "Rotar PDF",
+      "description": "Gira las páginas que elijas y guarda el PDF corregido.",
+      "title": "Rotar PDF online gratis"
+    },
+    "organize-pdf": {
+      "name": "Ordenar páginas PDF",
+      "description": "Reordena o elimina páginas escribiendo el nuevo orden.",
+      "title": "Ordenar páginas de un PDF gratis"
+    },
+    "watermark-pdf": {
+      "name": "Marca de agua en PDF",
+      "description": "Añade una marca de agua de texto a las páginas del PDF.",
+      "title": "Poner marca de agua a un PDF gratis"
+    },
+    "protect-pdf": {
+      "name": "Proteger PDF",
+      "description": "Cifra un PDF con una contraseña.",
+      "title": "Poner contraseña a un PDF gratis"
+    },
+    "unlock-pdf": {
+      "name": "Desbloquear PDF",
+      "description": "Quita la protección de un PDF que tienes permiso para abrir.",
+      "title": "Quitar contraseña de un PDF gratis"
+    },
+    "image-compressor": {
+      "name": "Comprimir imagen",
+      "description": "Reduce el peso de una imagen con un control de calidad claro.",
+      "title": "Comprimir imagen online gratis"
+    },
+    "image-size-reducer": {
+      "name": "Reducir tamaño de imagen",
+      "description": "Disminuye el peso de una imagen y compara el espacio ahorrado.",
+      "title": "Reducir el peso de una foto en KB gratis"
+    },
+    "compress-image-to-20kb": {
+      "name": "Comprimir imagen a 20 KB",
+      "description": "Deja una foto en 20 KB o menos para formularios online.",
+      "title": "Comprimir imagen a 20 KB gratis"
+    },
+    "compress-image-to-50kb": {
+      "name": "Comprimir imagen a 50 KB",
+      "description": "Deja una foto en 50 KB o menos con la mejor calidad posible.",
+      "title": "Comprimir imagen a 50 KB gratis"
+    },
+    "compress-image-to-100kb": {
+      "name": "Comprimir imagen a 100 KB",
+      "description": "Deja una foto en 100 KB o menos para subirla o enviarla.",
+      "title": "Comprimir imagen a 100 KB gratis"
+    },
+    "background-remover": {
+      "name": "Quitar fondo",
+      "description": "Elimina el fondo de una imagen y descarga un PNG transparente.",
+      "title": "Quitar fondo a una imagen gratis"
+    },
+    "image-resizer": {
+      "name": "Cambiar tamaño de imagen",
+      "description": "Define las dimensiones exactas manteniendo la proporción.",
+      "title": "Cambiar el tamaño de una imagen gratis"
+    },
+    "jpg-to-png": {
+      "name": "Convertir JPG a PNG",
+      "description": "Convierte imágenes JPG en archivos PNG sin pérdida.",
+      "title": "Convertir JPG a PNG gratis"
+    },
+    "png-to-jpg": {
+      "name": "Convertir PNG a JPG",
+      "description": "Crea archivos JPG ligeros a partir de imágenes PNG.",
+      "title": "Convertir PNG a JPG gratis"
+    },
+    "webp-to-jpg": {
+      "name": "Convertir WebP a JPG",
+      "description": "Convierte imágenes WebP en JPG compatibles con todo.",
+      "title": "Convertir WebP a JPG gratis"
+    },
+    "image-cropper": {
+      "name": "Recortar imagen",
+      "description": "Recorta una imagen con precisión antes de descargarla.",
+      "title": "Recortar imagen online gratis"
+    },
+    "image-rotator": {
+      "name": "Girar imagen",
+      "description": "Gira o voltea imágenes directamente en tu navegador.",
+      "title": "Girar imagen online gratis"
+    },
+    "image-to-webp": {
+      "name": "Convertir imagen a WebP",
+      "description": "Convierte imágenes comunes al formato WebP.",
+      "title": "Convertir imagen a WebP gratis"
+    },
+    "image-watermark": {
+      "name": "Marca de agua en imagen",
+      "description": "Añade tu propio texto en la esquina de una imagen.",
+      "title": "Poner marca de agua a una foto gratis"
+    },
+    "passport-photo": {
+      "name": "Foto carnet y pasaporte",
+      "description": "Recorta una foto a tamaño pasaporte e imprime varias copias en una hoja.",
+      "title": "Hacer foto de pasaporte online gratis"
+    },
+    "signature-resizer": {
+      "name": "Redimensionar firma",
+      "description": "Limpia, recorta y ajusta una firma para formularios online.",
+      "title": "Redimensionar firma para formularios gratis"
+    },
+    "image-to-text": {
+      "name": "Imagen a texto",
+      "description": "Extrae texto de fotos y escaneos con OCR.",
+      "title": "Extraer texto de una imagen (OCR) gratis"
+    },
+    "word-counter": {
+      "name": "Contador de palabras",
+      "description": "Cuenta palabras, caracteres, líneas y tiempo de lectura.",
+      "title": "Contador de palabras online gratis"
+    },
+    "character-counter": {
+      "name": "Contador de caracteres",
+      "description": "Mide los caracteres con y sin espacios.",
+      "title": "Contador de caracteres online gratis"
+    },
+    "uppercase-converter": {
+      "name": "Convertir a mayúsculas",
+      "description": "Pasa un texto a mayúsculas con un clic.",
+      "title": "Convertir texto a MAYÚSCULAS gratis"
+    },
+    "lowercase-converter": {
+      "name": "Convertir a minúsculas",
+      "description": "Pasa un texto a minúsculas.",
+      "title": "Convertir texto a minúsculas gratis"
+    },
+    "title-case-converter": {
+      "name": "Formato de título",
+      "description": "Da formato legible a los títulos.",
+      "title": "Convertidor a formato de título gratis"
+    },
+    "remove-extra-spaces": {
+      "name": "Quitar espacios sobrantes",
+      "description": "Limpia espacios repetidos y líneas en blanco.",
+      "title": "Quitar espacios extra de un texto gratis"
+    },
+    "remove-duplicate-lines": {
+      "name": "Quitar líneas duplicadas",
+      "description": "Conserva una sola copia de cada línea.",
+      "title": "Eliminar líneas duplicadas online gratis"
+    },
+    "text-reverser": {
+      "name": "Invertir texto",
+      "description": "Da la vuelta al texto: el último carácter pasa a ser el primero.",
+      "title": "Invertir texto al revés gratis"
+    },
+    "text-sorter": {
+      "name": "Ordenar texto",
+      "description": "Ordena líneas alfabética o numéricamente.",
+      "title": "Ordenar lista alfabéticamente gratis"
+    },
+    "reading-time-calculator": {
+      "name": "Tiempo de lectura",
+      "description": "Calcula la duración de lectura y de habla.",
+      "title": "Calculadora de tiempo de lectura gratis"
+    },
+    "json-formatter": {
+      "name": "Formateador JSON",
+      "description": "Da formato legible a un JSON compacto.",
+      "title": "Formateador JSON online gratis"
+    },
+    "json-validator": {
+      "name": "Validador JSON",
+      "description": "Encuentra errores de sintaxis en JSON.",
+      "title": "Validador JSON online gratis"
+    },
+    "base64-encoder": {
+      "name": "Codificar Base64",
+      "description": "Codifica texto UTF-8 en Base64.",
+      "title": "Codificar en Base64 online gratis"
+    },
+    "base64-decoder": {
+      "name": "Decodificar Base64",
+      "description": "Convierte Base64 de nuevo en texto legible.",
+      "title": "Decodificar Base64 online gratis"
+    },
+    "url-encoder": {
+      "name": "Codificar URL",
+      "description": "Prepara texto para usarlo en una URL.",
+      "title": "Codificador de URL online gratis"
+    },
+    "url-decoder": {
+      "name": "Decodificar URL",
+      "description": "Decodifica texto de URL con códigos de porcentaje.",
+      "title": "Decodificador de URL online gratis"
+    },
+    "uuid-generator": {
+      "name": "Generador de UUID",
+      "description": "Genera identificadores seguros versión 4.",
+      "title": "Generador de UUID online gratis"
+    },
+    "timestamp-converter": {
+      "name": "Convertidor de timestamp",
+      "description": "Convierte timestamps Unix y fechas.",
+      "title": "Convertidor de timestamp Unix gratis"
+    },
+    "regex-tester": {
+      "name": "Probador de regex",
+      "description": "Prueba expresiones regulares sin ejecutar código.",
+      "title": "Probar expresiones regulares online gratis"
+    },
+    "color-converter": {
+      "name": "Convertidor de color",
+      "description": "Convierte colores entre HEX, RGB y HSL.",
+      "title": "Convertidor de color HEX a RGB gratis"
+    }
+  },
+  "details": {
+    "merge-pdf": "Junta dos o más archivos PDF en uno solo. Usa las flechas para decidir cuál va primero; se añaden todas sus páginas y luego las del siguiente.",
+    "split-pdf": "Saca las páginas que elijas de un PDF y las guarda juntas en un PDF nuevo y más pequeño. Por ejemplo, 2-4 te da solo las páginas 2, 3 y 4.",
+    "compress-pdf": "Hace que un PDF pese menos, algo útil cuando un correo o un formulario limita el tamaño. Indica un objetivo en KB; el texto se mantiene nítido salvo que elijas la opción de menor calidad para un tamaño muy pequeño.",
+    "jpg-to-pdf": "Reúne tus imágenes JPG o PNG en un solo PDF, una imagen por página y en el orden de la lista. Práctico para enviar documentos escaneados o fotografiados.",
+    "word-to-pdf": "Transforma un documento DOCX o TXT en un PDF que se ve igual en cualquier dispositivo. Revisa antes la vista previa, porque los diseños complejos de Word pueden cambiar un poco.",
+    "pdf-to-jpg": "Guarda páginas de un PDF como imágenes JPG. Una página se descarga como una sola imagen y varias en un ZIP; escribe 1-z para convertirlas todas.",
+    "rotate-pdf": "Endereza páginas que están de lado o boca abajo. Solo se giran las páginas indicadas en la casilla, así que escribe 1-z para girar todo el documento.",
+    "organize-pdf": "Cambia el orden de las páginas o quita algunas. Escríbelas en el orden que quieras, por ejemplo 3,1,2; las que no pongas no aparecerán en el archivo nuevo.",
+    "watermark-pdf": "Estampa tu propio texto, como CONFIDENCIAL o el nombre de una empresa, en diagonal sobre todas las páginas. Se añade como imagen, así que no se puede seleccionar como texto normal.",
+    "protect-pdf": "Bloquea un PDF con una contraseña para que solo pueda abrirlo quien la conozca. Guárdala bien, porque no se puede recuperar.",
+    "unlock-pdf": "Elimina la contraseña de un PDF que puedes abrir legítimamente, para no tener que escribirla cada vez. Necesitas saber la contraseña actual.",
+    "image-compressor": "Baja el peso de una foto con un control de calidad: menos calidad, archivo más pequeño. El resultado es un JPG, así que las zonas transparentes quedan blancas.",
+    "image-size-reducer": "Comprime una imagen hasta que quepa en el tamaño en KB que escribas y muestra cuánto espacio has ahorrado. El resultado es un JPG.",
+    "compress-image-to-20kb": "Deja una foto en 20 KB o menos con un clic, un límite habitual en formularios de empleo, exámenes y admisiones. Las fotos muy grandes también pueden reducirse en ancho y alto.",
+    "compress-image-to-50kb": "Deja una foto en 50 KB o menos manteniendo la mejor calidad que quepa. Útil para solicitudes online y fotos de perfil.",
+    "compress-image-to-100kb": "Deja una foto en 100 KB o menos, con buen nivel de detalle y rápida de subir o enviar por correo.",
+    "background-remover": "Recorta la persona o el objeto y borra todo lo que hay detrás, y te entrega un PNG con fondo transparente. La primera vez descarga el modelo de recorte, así que tarda más.",
+    "image-resizer": "Cambia el ancho y el alto de una imagen en píxeles. Mantén bloqueada la proporción para que no se vea deformada.",
+    "jpg-to-png": "Pasa un JPG al formato PNG para las webs o aplicaciones que lo piden. El archivo suele pesar más y no se crea un fondo transparente.",
+    "png-to-jpg": "Convierte un PNG en JPG, que suele pesar mucho menos y funciona casi en cualquier sitio. Las zonas transparentes quedan blancas.",
+    "webp-to-jpg": "Convierte imágenes WebP, que suelen guardarse desde sitios web, en JPG que aceptan programas antiguos y formularios.",
+    "image-cropper": "Quita los bordes de una imagen. Elige cuánto conservar y desplaza el recorte a izquierda, derecha, arriba o abajo; la forma es la misma que la original.",
+    "image-rotator": "Gira una imagen 90, 180 o 270 grados, o la voltea en horizontal o vertical. Ideal para corregir fotos del móvil que salen de lado.",
+    "image-to-webp": "Convierte imágenes a WebP, un formato moderno que mantiene buena calidad con menos peso y ayuda a que las webs carguen más rápido.",
+    "image-watermark": "Escribe tu nombre o tu marca en la esquina inferior derecha de una imagen para que se sepa que es tuya.",
+    "passport-photo": "Recorta tu foto a tamaño de pasaporte o visado y puede colocar varias copias en una hoja de 4 × 6 pulgadas para imprimir. No cambia el fondo, así que haz la foto contra uno liso.",
+    "signature-resizer": "Limpia el fondo de papel de la foto de tu firma y la ajusta a los píxeles y KB exactos que piden los formularios online.",
+    "image-to-text": "Lee las palabras impresas en una foto, un escaneo o una captura y te da un texto que puedes copiar y editar. Reconoce inglés, urdu, hindi y árabe; funciona mejor con imágenes nítidas.",
+    "word-counter": "Te dice cuántas palabras, caracteres y líneas tiene tu texto y cuánto se tarda en leerlo. Útil para redacciones, publicaciones y trabajos con límite de palabras.",
+    "character-counter": "Cuenta cada letra, número y símbolo, con y sin espacios. Útil para SMS, biografías y títulos con límite de caracteres.",
+    "uppercase-converter": "Cambia todo tu texto a LETRAS MAYÚSCULAS para que no tengas que volver a escribirlo.",
+    "lowercase-converter": "Cambia todo tu texto a minúsculas. Práctico cuando algo se escribió con el bloqueo de mayúsculas activado.",
+    "title-case-converter": "Pone En Mayúscula La Inicial De Las Palabras para títulos. Las palabras cortas en inglés como “of” y “the” se dejan en minúscula.",
+    "remove-extra-spaces": "Ordena un texto desarreglado quitando espacios dobles, espacios al inicio o al final de las líneas y líneas en blanco repetidas.",
+    "remove-duplicate-lines": "Borra las líneas que aparecen más de una vez y conserva la primera. Ideal para limpiar listas de nombres, correos o números.",
+    "text-reverser": "Da la vuelta a tu texto para que el último carácter quede primero. Por ejemplo, “hola” se convierte en “aloh”.",
+    "text-sorter": "Ordena tus líneas de la A a la Z y coloca los números en su orden natural, de modo que item 2 va antes que item 10.",
+    "reading-time-calculator": "Estima cuánto se tarda en leer tu texto en silencio y en decirlo en voz alta. Útil para discursos, vídeos y artículos.",
+    "json-formatter": "Convierte un JSON apretado en una sola línea en líneas bien sangradas, fáciles de leer y revisar.",
+    "json-validator": "Comprueba si tu JSON está bien escrito y, si no, te indica dónde está el error.",
+    "base64-encoder": "Convierte texto en Base64, un conjunto seguro de caracteres para enviar datos en código y correos. No es cifrado: cualquiera puede decodificarlo.",
+    "base64-decoder": "Convierte una cadena Base64 en el texto original legible.",
+    "url-encoder": "Sustituye espacios y caracteres especiales por códigos como %20 para que un valor pueda ir con seguridad dentro de una dirección web.",
+    "url-decoder": "Convierte códigos como %20 de un enlace en caracteres normales para que puedas leerlo.",
+    "uuid-generator": "Crea identificadores únicos aleatorios, hasta 100 a la vez, para registros de bases de datos, archivos o pruebas.",
+    "timestamp-converter": "Cambia un timestamp Unix como 1700000000 en una fecha y hora normales, o una fecha en timestamp.",
+    "regex-tester": "Prueba tu patrón de búsqueda con un texto de ejemplo y lista cada coincidencia con su posición, para corregirlo antes de usarlo en tu código.",
+    "color-converter": "Cambia un código de color entre HEX, RGB y HSL para usarlo en diseño y CSS."
+  },
+  "nav": {
+    "primary": "Navegación principal",
+    "mobile": "Navegación móvil",
+    "searchShort": "Buscar…",
+    "searchCount": "Buscar en {count} herramientas…",
+    "searchLabel": "Buscar herramientas",
+    "allTools": "Todas",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "browseAll": "Ver las {count}",
+    "toolsCount": "{count} herramientas",
+    "popular": "Popular",
+    "toggleTheme": "Cambiar tema de color",
+    "logo": "Inicio de ToolAura",
+    "language": "Idioma"
+  },
+  "search": {
+    "placeholder": "Buscar en {count} herramientas…",
+    "label": "Buscar herramientas",
+    "matching": "Herramientas encontradas",
+    "clear": "Borrar búsqueda",
+    "noMatch": "Ninguna herramienta coincide con “{query}”.",
+    "noMatchHint": "Ninguna herramienta coincide con “{query}”. Prueba con “pdf”, “tamaño” o “json”.",
+    "results": "{count, plural, one {# resultado} other {# resultados}}",
+    "popular": "Herramientas populares",
+    "tools": "Herramientas",
+    "navigate": "moverse",
+    "open": "abrir",
+    "close": "cerrar"
+  },
+  "footer": {
+    "askTitle": "¿Te falta alguna herramienta?",
+    "askText": "Cuéntanos qué intentabas hacer y valoraremos añadirla.",
+    "searchTools": "Buscar herramientas",
+    "suggest": "Sugerir",
+    "blurb": "Herramientas gratis en el navegador para las pequeñas tareas con archivos de cada día. Sin cuentas y sin subidas.",
+    "categories": "Categorías",
+    "popular": "Populares",
+    "company": "Proyecto",
+    "legal": "Legal",
+    "about": "Quiénes somos",
+    "contact": "Contacto",
+    "faq": "Preguntas frecuentes",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "disclaimer": "Aviso legal",
+    "copyright": "© 2026 ToolAura",
+    "backToTop": "Volver arriba"
+  },
+  "home": {
+    "kicker": "{count} herramientas gratis. Sin cuenta.",
+    "heroFirst": "Une un PDF,",
+    "heroMarked": "reduce una foto",
+    "heroComma": ",",
+    "heroLast": "arregla un texto.",
+    "subtitle": "Herramientas sencillas que funcionan en tu navegador. Tus archivos se quedan en tu dispositivo y no hay que registrarse.",
+    "trySearch": "Prueba “20kb”, “pdf” o “jpg”.",
+    "mostUsed": "Las más usadas",
+    "browseEverything": "Ver todas",
+    "marquee": "Ver todas las herramientas",
+    "jobsTitle": "Para qué se usa",
+    "jobsText": "La mayoría de las visitas son una tarea rápida. Si la tuya está en la lista, la tienes a un clic.",
+    "jobs": {
+      "photo20": "Dejar una foto por debajo de 20 KB para un formulario de empleo o admisión",
+      "merge": "Unir páginas escaneadas en un solo PDF",
+      "passport": "Hacer fotos de pasaporte para imprimir en casa",
+      "signature": "Ajustar una firma para una solicitud online",
+      "word": "Convertir un Word en PDF antes de enviarlo",
+      "ocr": "Copiar el texto de una captura o de la foto de una página"
+    },
+    "byType": "Explora por tipo",
+    "privacyTitle": "Tus archivos no salen de tu equipo",
+    "privacyText": "La mayoría de estas webs suben lo que les das a un servidor. ToolAura no. El trabajo con PDF, imágenes y texto ocurre dentro de la pestaña de tu navegador, así que no hay nada que podamos guardar, compartir o perder.",
+    "questions": "Preguntas",
+    "faq": {
+      "q1": "¿De verdad es gratis?",
+      "a1": "Sí. Sin registro, sin periodo de prueba y sin límite diario.",
+      "q2": "¿Suben mis archivos?",
+      "a2": "No. Todo ocurre en la pestaña de tu navegador, así que los archivos se quedan en tu ordenador o móvil. Imagen a texto y Quitar fondo descargan un archivo auxiliar la primera vez, pero tu imagen tampoco se envía a ningún sitio.",
+      "q3": "¿Por qué mi archivo no se redujo?",
+      "a3": "Algunos archivos ya son casi tan pequeños como pueden ser sin verse peor. En ese caso la herramienta te lo dice en lugar de devolverte una copia más borrosa.",
+      "q4": "¿Funciona en el móvil?",
+      "a4": "Sí. Los PDF o fotos muy grandes pueden ir lentos en móviles antiguos, porque el trabajo lo hace el propio móvil."
+    },
+    "example": {
+      "label": "Por ejemplo",
+      "file": "foto_formulario.jpg",
+      "pixels": "4032 × 3024 píxeles",
+      "before": "Antes",
+      "beforeSize": "3,8 MB",
+      "after": "Después",
+      "afterSize": "19 KB"
+    }
+  },
+  "category": {
+    "breadcrumb": "Ruta de navegación",
+    "home": "Inicio",
+    "intro": "{description} {count} herramientas, todas gratis.",
+    "allHeading": "Todas las herramientas: {name}"
+  },
+  "toolPage": {
+    "breadcrumb": "Ruta de navegación",
+    "home": "Inicio",
+    "badge": "Funciona en tu navegador. Gratis y sin registro.",
+    "what": "Qué hace esta herramienta",
+    "how": "Cómo funciona",
+    "step1": "Elige tu archivo o pega tu texto.",
+    "step2": "Cambia los ajustes si lo necesitas. Los valores por defecto sirven a casi todos.",
+    "step3": "Descarga o copia el resultado. No guardamos nada.",
+    "questions": "Preguntas",
+    "freeQ": "¿{name} es gratis?",
+    "freeA": "Sí, completamente. Tampoco necesitas una cuenta.",
+    "keepQ": "¿Guardan una copia de mi archivo?",
+    "keepA": "No. Tu archivo se procesa en tu navegador y nunca se nos envía, así que no hay nada que guardar.",
+    "downloadQ": "¿Puedo descargar el resultado?",
+    "downloadA": "Sí. Las herramientas de archivos ofrecen una descarga y las de texto permiten copiar el resultado o guardarlo como archivo.",
+    "more": "Más herramientas: {name}"
+  },
+  "about": {
+    "title": "Quiénes somos",
+    "description": "Por qué existe ToolAura: herramientas de archivos gratis que funcionan en tu navegador, sin registro ni subidas.",
+    "heading": "Por qué existe ToolAura",
+    "intro": "Las pequeñas tareas con archivos no deberían exigir una cuenta, una subida ni una marca de agua.",
+    "startTitle": "Cómo empezó",
+    "startText": "Necesitas unir dos PDF, o dejar una foto por debajo de 50 KB para un formulario, y cada web que encuentras quiere que subas el archivo, te registres o aceptes una marca de agua. ToolAura es el conjunto de herramientas que queríamos usar: gratis, rápido y funcionando en tu propio navegador.",
+    "careTitle": "Lo que nos importa",
+    "care1": "Tus archivos se quedan en tu dispositivo. No se nos sube nada.",
+    "care2": "Si una herramienta no puede hacer algo bien, debe decirlo en lugar de fingir.",
+    "care3": "Debe funcionar tanto en un móvil antiguo como en un portátil.",
+    "care4": "Los errores deben explicarse con palabras sencillas."
+  },
+  "contact": {
+    "title": "Contacto",
+    "description": "Contacta con el equipo de ToolAura para sugerencias, problemas o dudas de privacidad.",
+    "heading": "Escríbenos",
+    "intro": "¿Has encontrado un fallo, quieres una herramienta nueva o tienes una duda sobre privacidad? Envíanos un correo.",
+    "emailTitle": "Correo",
+    "noEmail": "El propietario del sitio aún no ha configurado una dirección de contacto pública. Define <code>CONTACT_EMAIL</code> antes del lanzamiento para activar este medio de contacto.",
+    "reportTitle": "Informar de un problema",
+    "reportText": "Si algo falló, dinos qué herramienta, qué navegador y dispositivo, y qué hiciste justo antes. Por favor, no adjuntes documentos privados."
+  },
+  "faqPage": {
+    "title": "Preguntas frecuentes",
+    "description": "Respuestas sobre cuentas, privacidad, archivos y descargas en ToolAura.",
+    "heading": "Preguntas frecuentes",
+    "intro": "Respuestas breves a lo que más se pregunta.",
+    "q1": "¿Necesito una cuenta?",
+    "a1": "No. Abre una herramienta y úsala.",
+    "q2": "¿Dónde se procesan mis archivos?",
+    "a2": "En tu navegador, en tu propio dispositivo. No se nos suben.",
+    "q3": "¿Guardan alguno de mis archivos?",
+    "a3": "No. Como no se sube nada, no tenemos nada que guardar.",
+    "q4": "¿Cómo obtengo el resultado?",
+    "a4": "Las herramientas de archivos ofrecen una descarga. Las de texto permiten copiar el resultado o guardarlo como archivo .txt.",
+    "q5": "¿Funciona en el móvil?",
+    "a5": "Sí. Los archivos muy grandes pueden ir lentos en móviles antiguos, porque el trabajo lo hace el móvil."
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "description": "Cómo está diseñado ToolAura para tratar archivos, texto, analítica y servicios de terceros.",
+    "heading": "Política de privacidad",
+    "intro": "Esta plantilla de lanzamiento debe ser revisada y adaptada por el propietario del sitio según los servicios activados en producción.",
+    "h1": "Archivos y texto",
+    "p1": "ToolAura está diseñado para procesar el contenido localmente en el navegador siempre que sea posible. El procesamiento local significa que el contenido seleccionado no necesita salir de tu dispositivo. Las herramientas que requieran un servidor deben indicarlo antes de continuar.",
+    "h2": "Procesamiento temporal",
+    "p2": "Si una función requiere un servidor, el contenido debe conservarse solo el tiempo necesario para completar la solicitud y eliminarse automáticamente después. El contenido de documentos privados no debe escribirse en los registros de la aplicación.",
+    "h3": "Preferencias y analítica",
+    "p3": "Pueden guardarse en tu dispositivo preferencias no sensibles, como el tema. Antes de activar analítica, publicidad o herramientas de consentimiento, el propietario debe actualizar esta política con los proveedores, fines, plazos de conservación y opciones de usuario reales.",
+    "h4": "Contacto",
+    "p4": "Las dudas sobre privacidad pueden enviarse por el medio indicado en la página de contacto."
+  },
+  "terms": {
+    "title": "Términos y condiciones",
+    "description": "Condiciones de uso de las herramientas online de ToolAura.",
+    "heading": "Términos y condiciones",
+    "intro": "Estas condiciones generales son un punto de partida y deben revisarse según la jurisdicción del propietario antes del lanzamiento público.",
+    "h1": "Uso aceptable",
+    "p1": "Usa ToolAura solo con contenido que estés autorizado a procesar. No utilices el servicio para infringir leyes, derechos, controles de seguridad o la disponibilidad de la plataforma.",
+    "h2": "Tu contenido",
+    "p2": "Eres responsable de los archivos y textos que aportas y de revisar cualquier resultado antes de confiar en él.",
+    "h3": "Disponibilidad",
+    "p3": "Las funciones pueden cambiar o no estar disponibles temporalmente. ToolAura no garantiza que todos los resultados sean adecuados para cualquier fin legal, financiero, médico o profesional.",
+    "h4": "Servicios de terceros",
+    "p4": "Los proveedores opcionales de analítica, publicidad o alojamiento pueden tener sus propias condiciones cuando esos servicios estén activados."
+  },
+  "disclaimer": {
+    "title": "Aviso legal",
+    "description": "Limitaciones importantes de los resultados y la información de ToolAura.",
+    "heading": "Aviso legal",
+    "intro": "ToolAura ofrece utilidades de uso general, no asesoramiento profesional ni resultados garantizados.",
+    "h1": "Revisa cada resultado",
+    "p1": "Las conversiones, la compresión y las transformaciones de texto pueden introducir errores o cambios de formato. Conserva una copia original y comprueba el resultado antes de usarlo.",
+    "h2": "Documentos importantes",
+    "p2": "No dejes un archivo convertido o modificado como única copia de información legal, financiera, médica o importante.",
+    "h3": "Compatibilidad del navegador",
+    "p3": "Los resultados pueden variar según el navegador, la memoria disponible del dispositivo y la estructura del archivo original."
+  },
+  "ui": {
+    "copy": "Copiar resultado",
+    "copied": "Copiado",
+    "download": "Descargar .{ext}",
+    "startOver": "Empezar de nuevo",
+    "errorTitle": "No se pudo procesar",
+    "result": "Resultado",
+    "processed": "Procesado y listo para usar",
+    "codeOutput": "Código",
+    "textOutput": "Texto",
+    "dateTime": "FECHA Y HORA",
+    "matches": "COINCIDENCIAS",
+    "color": "COLOR",
+    "targetTooSmall": "El tamaño pedido es demasiado pequeño para esta imagen. Prueba un valor algo mayor.",
+    "encodeFail": "El navegador no pudo codificar esta imagen.",
+    "resizeFail": "Este navegador no permite cambiar el tamaño del lienzo.",
+    "canvasFail": "Este navegador no permite usar canvas."
+  },
+  "text": {
+    "label": "Tu texto",
+    "placeholder": "Pega o escribe el texto aquí…",
+    "stats": "<b>{words}</b> palabras · <b>{chars}</b> caracteres · <b>{lines}</b> líneas",
+    "process": "Procesar texto",
+    "meta": "{count} caracteres en el resultado",
+    "wordCounter": "Palabras: {words}\nCaracteres: {chars}\nCaracteres sin espacios: {noSpaces}\nLíneas: {lines}\nTiempo de lectura estimado: {minutes} min",
+    "characterCounter": "Caracteres: {chars}\nSin espacios: {noSpaces}\nPalabras: {words}\nLíneas: {lines}",
+    "readingTime": "Palabras: {words}\nTiempo de lectura (225 ppm): {readMin} min {readSec} s\nTiempo de habla (130 ppm): {speakMin} min {speakSec} s",
+    "titleAnalysis": "Análisis completado",
+    "titleDuplicates": "Líneas duplicadas eliminadas",
+    "titleSpacing": "Espacios corregidos",
+    "titleSorted": "Texto ordenado",
+    "titleConverted": "Texto convertido"
+  },
+  "developer": {
+    "regexLabel": "Expresión regular",
+    "regexPlaceholder": "p. ej. \\\\b[A-Z]\\\\w+",
+    "flags": "Indicadores",
+    "testText": "Texto de prueba",
+    "howMany": "¿Cuántos UUID?",
+    "colorValue": "Color",
+    "input": "Entrada",
+    "valuePlaceholder": "Escribe el valor aquí…",
+    "colorPlaceholder": "#4F46E5, rgb(79, 70, 229) o hsl(243, 75%, 59%)",
+    "validate": "Validar JSON",
+    "test": "Probar regex",
+    "process": "Procesar",
+    "errorRgb": "Los canales RGB deben estar entre 0 y 255.",
+    "errorHsl": "La saturación y la luminosidad HSL deben estar entre 0% y 100%.",
+    "errorColor": "Escribe el color en HEX, rgb(…) o hsl(…).",
+    "errorDate": "Escribe un timestamp Unix o una fecha válidos.",
+    "errorGeneric": "No se pudo procesar la entrada.",
+    "timestamp": "ISO: {iso}\nLocal: {local}\nSegundos Unix: {seconds}\nMilisegundos Unix: {milliseconds}",
+    "match": "{number}. “{match}” en la posición {index}",
+    "noMatches": "No hay coincidencias.",
+    "titleValid": "JSON válido",
+    "titleFormatted": "JSON formateado",
+    "titleRegex": "Prueba completada",
+    "titleUuid": "UUID generados",
+    "titleColor": "Colores convertidos",
+    "titleDecoded": "Resultado decodificado",
+    "titleEncoded": "Resultado codificado",
+    "titleConverted": "Resultado convertido",
+    "metaValid": "La sintaxis es válida",
+    "metaLines": "{count, plural, one {# línea de resultado} other {# líneas de resultado}}",
+    "metaUuid": "{count, plural, one {# identificador generado} other {# identificadores generados}}",
+    "metaChars": "{count} caracteres en la salida"
+  },
+  "pdf": {
+    "onlyImages": "Solo se admiten imágenes JPG y PNG.",
+    "onlyPdf": "Solo se admiten archivos PDF.",
+    "tooBig": "{name} supera el límite de 50 MB por archivo.",
+    "chooseFile": "Elegir un archivo",
+    "chooseFiles": "Elegir archivos",
+    "acceptImages": "JPG o PNG · hasta 50 MB cada uno · se procesa en tu dispositivo",
+    "acceptPdf": "PDF · hasta 50 MB cada uno · se procesa en tu dispositivo",
+    "moveUp": "Subir",
+    "moveDown": "Bajar",
+    "remove": "Quitar",
+    "pageOrder": "Nuevo orden de páginas",
+    "pageSelection": "Selección de páginas",
+    "rangePlaceholder": "1-3,5 o z-1",
+    "rangeHint": "Ejemplos: 1-3,5 · z es la última página · z-1 invierte el orden",
+    "targetLabel": "Tamaño objetivo (KB)",
+    "targetPlaceholder": "p. ej. 500",
+    "targetHint": "1 MB = 1024 KB. El texto se mantiene nítido y las imágenes con buena calidad, por lo que algunos tamaños muy pequeños no se alcanzan.",
+    "rotation": "Rotación",
+    "cw90": "90° a la derecha",
+    "r180": "180°",
+    "cw270": "270° a la derecha",
+    "watermarkText": "Texto de la marca de agua",
+    "watermarkDefault": "CONFIDENCIAL",
+    "opacity": "Opacidad",
+    "newPassword": "Contraseña nueva",
+    "currentPassword": "Contraseña actual",
+    "jpgQuality": "Calidad JPG",
+    "processing": "Procesando…",
+    "process": "Procesar PDF",
+    "download": "Descargar resultado",
+    "clear": "Limpiar",
+    "ready": "Resultado listo para descargar",
+    "shortfall": "<strong>El archivo pesa {size}, más que tus {target} KB.</strong> La descarga de arriba conserva buena calidad. Si te importa más el tamaño exacto, redúcelo con menos calidad.",
+    "makeUnder": "Dejarlo por debajo de {target} KB",
+    "mergeMin": "Elige al menos dos archivos PDF para unirlos.",
+    "targetMin": "Escribe un tamaño de al menos 1 KB o deja la casilla vacía.",
+    "originalKept": "Se conserva el original: ya pesa menos de {size}.",
+    "saved": "Ahorrados {size} ({percent}%).",
+    "efficient": "Este PDF ya está bien comprimido, así que se conservó el original.",
+    "restricted": "{summary} Este PDF tiene restricciones de seguridad y no se puede reducir. Usa primero Desbloquear PDF con su contraseña y después comprímelo.",
+    "missed": "{summary} No se pudo llegar a {size} sin estropear la calidad.",
+    "flattened": "{summary} Las páginas se guardaron como imágenes para alcanzar tu tamaño, así que el texto ya no se puede seleccionar.",
+    "lowered": "{summary} Se bajó la calidad de las imágenes para alcanzar tu tamaño; el texto sigue nítido.",
+    "localRender": "Las páginas se generaron en tu navegador.",
+    "enterWatermark": "Escribe el texto de la marca de agua.",
+    "passwordMin": "Usa una contraseña de al menos 4 caracteres.",
+    "protected": "Se aplicó protección con contraseña AES-256 en tu dispositivo con QPDF.",
+    "enterPassword": "Escribe la contraseña actual del PDF.",
+    "unlocked": "La contraseña se quitó tras verificarla correctamente.",
+    "unavailable": "Esta operación con PDF no está disponible.",
+    "unable": "No se pudo procesar este PDF.",
+    "pictureFail": "No se pudo codificar una imagen.",
+    "renderFail": "No es posible dibujar la página en este navegador.",
+    "pageFail": "No se pudo codificar la página.",
+    "ranges": "Usa rangos como 1-3,5.",
+    "outside": "Las páginas elegidas no existen en este documento.",
+    "conversionFail": "Este navegador no permite convertir la imagen.",
+    "pngFail": "No se pudo convertir la imagen PNG a JPEG.",
+    "smallest": "Este PDF no puede reducirse tanto. Lo mínimo posible es unos {size}."
+  },
+  "image": {
+    "wrongType": "Elige una imagen JPG, PNG o WebP.",
+    "tooBig": "El tamaño máximo de imagen es 25 MB.",
+    "decode": "Tu navegador no pudo leer esta imagen.",
+    "targetRange": "Escribe un tamaño entre 1 KB y 25.600 KB.",
+    "unable": "No se pudo procesar la imagen.",
+    "bgInfo": "El modelo de recorte se descarga la primera vez y después procesa la imagen en tu dispositivo. El pelo fino y los objetos transparentes pueden requerir retoques.",
+    "choose": "Elige o arrastra una imagen",
+    "accepts": "JPG, PNG o WebP · máximo 25 MB",
+    "original": "Original",
+    "result": "Resultado",
+    "processToPreview": "Procesa para ver",
+    "noResult": "Aún no hay resultado",
+    "previewAlt": "Vista previa: {title}",
+    "width": "Ancho",
+    "height": "Alto",
+    "lock": "Mantener proporción",
+    "quality": "Calidad",
+    "presetNote": "El resultado será un JPG de <strong>{kb} KB o menos</strong>, con la mayor calidad que quepa. Las fotos muy grandes solo se reducen si hace falta.",
+    "targetLabel": "Tamaño de salida (KB)",
+    "targetHint": "El resultado quedará en ese tamaño o por debajo, con la mayor calidad posible.",
+    "rotation": "Rotación",
+    "noRotation": "Sin girar",
+    "cw90": "90° a la derecha",
+    "r180": "180°",
+    "cw270": "270° a la derecha",
+    "flipX": "Voltear en horizontal",
+    "flipY": "Voltear en vertical",
+    "cropSize": "Tamaño del recorte",
+    "cropX": "Posición horizontal",
+    "cropY": "Posición vertical",
+    "watermarkText": "Texto de la marca de agua",
+    "watermarkDefault": "© ToolAura",
+    "preparing": "Preparando el modelo y quitando el fondo… {progress}",
+    "removing": "Quitando el fondo…",
+    "processing": "Procesando…",
+    "removeBackground": "Quitar fondo",
+    "process": "Procesar imagen",
+    "download": "Descargar",
+    "clear": "Limpiar",
+    "ready": "Imagen lista para descargar",
+    "originalKept": "se conserva el original, ya está por debajo de {size}",
+    "sizeDetails": "{width} × {height}px · calidad {quality}% · objetivo {size}",
+    "smaller": "{percent}% más ligera",
+    "compact": "Ya estaba optimizada"
+  },
+  "passport": {
+    "preset35": "35 × 45 mm — Reino Unido, UE y muchos otros países",
+    "preset51": "2 × 2 pulgadas (51 × 51 mm) — EE. UU. y visados de estilo estadounidense",
+    "preset33": "33 × 48 mm — China",
+    "preset50": "50 × 70 mm — Canadá",
+    "presetCustom": "Tamaño personalizado (mm)",
+    "info": "Usa una foto de frente sobre un fondo claro y liso. Los requisitos cambian según el país y la oficina: comprueba siempre el tamaño oficial, la altura de la cabeza y el fondo antes de imprimir o subirla.",
+    "choose": "Elige una foto",
+    "accepts": "JPG, PNG o WebP · máximo 25 MB · se procesa en tu dispositivo",
+    "wrongType": "Elige una foto JPG, PNG o WebP.",
+    "tooBig": "El tamaño máximo de foto es 25 MB.",
+    "decode": "Tu navegador no pudo leer esta foto.",
+    "createFail": "No se pudo crear la foto.",
+    "sheetFail": "No se pudo crear la hoja de impresión.",
+    "sheetTooLarge": "Este tamaño de foto no cabe en una hoja de 4 × 6 pulgadas.",
+    "previewLabel": "Vista previa de la foto de pasaporte",
+    "dimensions": "{width} × {height}px · {widthMm} × {heightMm} mm",
+    "guideSuffix": " · coloca la cara dentro de la guía",
+    "photoSize": "Tamaño de la foto",
+    "widthMm": "Ancho (mm)",
+    "heightMm": "Alto (mm)",
+    "range": "El ancho y el alto deben estar entre 10 y 100 mm.",
+    "zoom": "Zoom",
+    "posX": "Posición horizontal",
+    "posY": "Posición vertical",
+    "maxKb": "Tamaño máximo (KB)",
+    "noLimit": "Sin límite",
+    "maxHint": "Para formularios online, p. ej. 50 o 100",
+    "guide": "Mostrar guía de rostro (solo en la vista previa)",
+    "download": "Descargar foto",
+    "sheet": "Descargar hoja 4 × 6",
+    "clear": "Limpiar",
+    "downloaded": "Descargado",
+    "details": "{widthMm} × {heightMm} mm · {width} × {height}px a {dpi} ppp",
+    "reduced": "{width} × {height}px (reducida para caber en {kb} KB)",
+    "sheetDetails": "{copies} copias en una hoja de 4 × 6 pulgadas a {dpi} ppp. Imprime al 100%"
+  },
+  "signature": {
+    "presetCustom": "Tamaño personalizado (px)",
+    "wrongType": "Elige una imagen JPG, PNG o WebP de tu firma.",
+    "tooBig": "El tamaño máximo de imagen es 25 MB.",
+    "decode": "Tu navegador no pudo leer esta imagen.",
+    "createFail": "No se pudo crear la firma.",
+    "info": "Firma sobre papel blanco liso con un bolígrafo oscuro y haz una foto recta y bien iluminada. Comprueba los píxeles y el límite de peso que pide tu formulario.",
+    "choose": "Elige una foto o escaneo de tu firma",
+    "accepts": "JPG, PNG o WebP · máximo 25 MB · se procesa en tu dispositivo",
+    "previewLabel": "Vista previa de la firma",
+    "actualSize": "Tamaño real de salida: {width} × {height}px",
+    "outputSize": "Tamaño de salida",
+    "width": "Ancho (px)",
+    "height": "Alto (px)",
+    "range": "El ancho debe ser de 20 a 3000 px y el alto de 10 a 3000 px.",
+    "format": "Formato",
+    "jpg": "JPG (fondo blanco)",
+    "png": "PNG (fondo transparente)",
+    "maxKb": "Tamaño máximo (KB)",
+    "noLimit": "Sin límite",
+    "ink": "Color de la tinta",
+    "inkOriginal": "Mantener original",
+    "inkBlack": "Negro",
+    "inkBlue": "Azul",
+    "cleanupStrength": "Intensidad de limpieza del fondo",
+    "cleanupHint": "Súbela si quedan sombras del papel; bájala si desaparecen trazos finos.",
+    "cleanup": "Limpiar el fondo de papel",
+    "trim": "Recortar espacio vacío",
+    "download": "Descargar firma",
+    "clear": "Limpiar",
+    "downloaded": "Firma descargada",
+    "details": "{width} × {height}px · {format}",
+    "reduced": "{width} × {height}px (reducida para caber en {kb} KB) · JPG"
+  },
+  "ocr": {
+    "eng": "Inglés",
+    "urd": "Urdu",
+    "engUrd": "Inglés + urdu",
+    "hin": "Hindi",
+    "ara": "Árabe",
+    "loadingCore": "Cargando el motor OCR",
+    "starting": "Iniciando el motor OCR",
+    "languageData": "Descargando datos del idioma",
+    "preparing": "Preparando",
+    "reading": "Leyendo el texto",
+    "working": "Trabajando",
+    "wrongType": "Elige una imagen JPG, PNG o WebP.",
+    "tooBig": "El tamaño máximo de imagen es 20 MB.",
+    "noText": "No se encontró texto legible. Prueba con una imagen más nítida, bien iluminada y con letra más grande.",
+    "failed": "No se pudo extraer el texto de esta imagen.",
+    "info": "El motor OCR y los datos del idioma se descargan la primera vez; después tu imagen se lee en tu dispositivo y no se sube. El texto impreso funciona mejor; la letra manuscrita o decorativa puede no reconocerse bien.",
+    "choose": "Elige una imagen con texto",
+    "accepts": "JPG, PNG o WebP · máximo 20 MB · se procesa en tu dispositivo",
+    "image": "Imagen",
+    "previewAlt": "Vista previa de la imagen elegida",
+    "language": "Idioma del texto",
+    "extracting": "Extrayendo…",
+    "extract": "Extraer texto",
+    "clear": "Limpiar",
+    "title": "Texto extraído",
+    "meta": "{count} caracteres · {confidence}% de confianza media"
+  },
+  "word": {
+    "wrongType": "Elige un documento DOCX o TXT. Los archivos .doc antiguos no se admiten.",
+    "tooBig": "El tamaño máximo del documento es 15 MB.",
+    "previewFail": "No se pudo mostrar la vista previa.",
+    "generateFail": "No se pudo generar el PDF.",
+    "pageFail": "Este navegador no permite generar las páginas del documento.",
+    "info": "El diseño DOCX se dibuja en tu navegador y se convierte página a página. Las funciones complejas de Word pueden verse algo distintas, así que revisa la vista previa antes de descargar.",
+    "choose": "Elige un documento Word o de texto",
+    "accepts": "DOCX o TXT · máximo 15 MB",
+    "placeholder": "La vista previa aparecerá aquí",
+    "preparing": "Preparando…",
+    "convert": "Convertir a PDF",
+    "download": "Descargar PDF",
+    "clear": "Limpiar",
+    "ready": "PDF listo para descargar"
+  }
+}

@@ -1,4 +1,6 @@
-export function canvasToBlob(canvas: HTMLCanvasElement, mime: string, quality: number) { return new Promise<Blob>((resolve, reject) => canvas.toBlob((value) => value ? resolve(value) : reject(new Error("The browser could not encode this image.")), mime, quality)); }
+import { UserError } from "./errors";
+
+export function canvasToBlob(canvas: HTMLCanvasElement, mime: string, quality: number) { return new Promise<Blob>((resolve, reject) => canvas.toBlob((value) => value ? resolve(value) : reject(new UserError("ui.encodeFail")), mime, quality)); }
 
 export async function encodeToTargetSize(source: HTMLCanvasElement, targetBytes: number) {
   let canvas = source;
@@ -19,10 +21,10 @@ export async function encodeToTargetSize(source: HTMLCanvasElement, targetBytes:
     const nextHeight = Math.max(1, Math.floor(canvas.height * scale));
     if (nextWidth === canvas.width && nextHeight === canvas.height) break;
     const next = document.createElement("canvas"); next.width = nextWidth; next.height = nextHeight;
-    const context = next.getContext("2d"); if (!context) throw new Error("Canvas resizing is unavailable in this browser.");
+    const context = next.getContext("2d"); if (!context) throw new UserError("ui.resizeFail");
     context.fillStyle = "#ffffff"; context.fillRect(0, 0, next.width, next.height); context.drawImage(canvas, 0, 0, next.width, next.height); canvas = next;
   }
-  throw new Error("This target size is too small for the selected image. Try a slightly larger value.");
+  throw new UserError("ui.targetTooSmall");
 }
 
 export function acceptsImage(file: File) { return ["image/jpeg", "image/png", "image/webp"].includes(file.type); }

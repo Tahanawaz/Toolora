@@ -24,6 +24,7 @@ body { margin:0; background:var(--background); color:var(--foreground); font-fam
 .premium-card { position:relative; }
 main > .page-enter > section:not(:first-child) { content-visibility:auto; contain-intrinsic-size:auto 780px; }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-delay:0s!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
+.word-preview { color:#0f172a; }
 .word-preview .docx-wrapper { background:transparent!important; padding:0!important; }
 .word-preview section.docx { margin:0 auto 1rem!important; box-shadow:0 8px 28px rgba(15,23,42,.12)!important; }
 .toolaura-text-page { min-height:70rem; white-space:pre-wrap; overflow-wrap:anywhere; background:white; padding:4rem; font:16px/1.65 Georgia,serif; box-shadow:0 8px 28px rgba(15,23,42,.12); }
@@ -106,3 +107,20 @@ label.group:has(> input[type=file]:focus-visible) { outline:2px solid var(--prim
 .workbench label.group:has(> input[type=file]) { border-color:color-mix(in srgb,var(--primary) 28%,var(--border)); background-image:radial-gradient(28rem 12rem at 50% 0%,color-mix(in srgb,var(--primary) 9%,transparent),transparent 70%); }
 .workbench label.group:has(> input[type=file]):hover { border-color:var(--primary); }
 details > summary::-webkit-details-marker { display:none; }
+
+/* Hindi only. Latin text keeps the normal fonts; Devanagari falls through to Noto Sans Devanagari. */
+html:lang(hi) { --font-display:"Fraunces Variable","Noto Sans Devanagari Variable",Georgia,serif; }
+html:lang(hi) body { font-family:"Manrope Variable","Noto Sans Devanagari Variable",ui-sans-serif,system-ui,sans-serif; }
+/* Devanagari has marks above and below the line, so tight headings and letter-spacing break it. */
+html:lang(hi) h1 { line-height:1.3; }
+html:lang(hi) h2 { line-height:1.35; }
+html:lang(hi) :is(h1, h2, h3, [class*="tracking-"]) { letter-spacing:0; }
+
+/* Narrow phones: make room in the header for the language button. */
+@media (max-width:379.98px) {
+  header .nav-icon-btn { width:2rem; }
+  header div:has(> .nav-icon-btn) { gap:0; }
+  header a.group:has(> .font-display) { gap:.375rem; }
+  header a.group:has(> .font-display) > svg { width:1.875rem; height:1.875rem; }
+  header a.group > .font-display { font-size:1.125rem; }
+}

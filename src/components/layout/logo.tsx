@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 /** ToolAura mark: a T + A monogram inside an aura ring, with a small orbiting bead. */
 export function LogoMark({ id = "ta", className }: { id?: string; className?: string }) {
@@ -21,7 +22,8 @@ export function LogoMark({ id = "ta", className }: { id?: string; className?: st
 }
 
 export function Logo({ id, onDark = false }: { id?: string; onDark?: boolean }) {
-  return <Link href="/" className="group inline-flex items-center gap-2.5" aria-label="ToolAura home">
+  const t = useTranslations();
+  return <Link href="/" className="group inline-flex items-center gap-2.5" aria-label={t("nav.logo")}>
     <LogoMark id={id} className="size-9 shrink-0" />
     <span className="font-display text-[1.35rem] font-semibold tracking-[-.02em]">Tool<span className={onDark ? "text-violet-300" : "text-violet-600 dark:text-violet-400"}>Aura</span></span>
   </Link>;

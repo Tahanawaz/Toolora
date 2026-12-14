@@ -1,5 +1,0 @@
-import type { Metadata } from "next";
-import { ContentPage } from "@/components/content-page";
-export const metadata: Metadata = { title: "Frequently Asked Questions", description: "Answers about ToolAura accounts, privacy, file handling, and downloads." };
-const questions = [["Do I need an account?", "No. Open a tool and use it."], ["Where are my files processed?", "Inside your browser, on your own device. They aren't uploaded to us."], ["Do you keep any of my files?", "No. Since nothing is uploaded, there's nothing for us to keep."], ["How do I get my result?", "File tools give you a download. Text tools let you copy the result or save it as a .txt file."], ["Does it work on a phone?", "Yes. Very large files can be slow on older phones, because the phone is doing the work."]];
-export default function FaqPage() { return <ContentPage title="FAQ" intro="Short answers to the things people ask most.">{questions.map(([q, a]) => <section key={q}><h2>{q}</h2><p>{a}</p></section>)}</ContentPage>; }

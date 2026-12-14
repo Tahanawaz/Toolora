@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "siteTitle": "ToolAura — Alat PDF, Gambar & Teks Gratis",
+    "siteDescription": "Alat PDF, gambar, teks, dan developer gratis yang berjalan di browser Anda. Tanpa daftar, dan file Anda tidak pernah diunggah.",
+    "toolDescription": "{description} Gunakan {name} gratis di ToolAura: pengaturan yang jelas, diproses di perangkat Anda bila memungkinkan, dan hasil siap diunduh."
+  },
+  "categories": {
+    "pdf": {
+      "name": "Alat PDF",
+      "shortName": "PDF",
+      "description": "Gabung, pisah, ubah, dan rapikan file PDF dengan aman."
+    },
+    "image": {
+      "name": "Alat Gambar",
+      "shortName": "Gambar",
+      "description": "Ubah ukuran, kompres, konversi, potong, dan poles gambar di perangkat Anda."
+    },
+    "text": {
+      "name": "Alat Teks",
+      "shortName": "Teks",
+      "description": "Hitung, bersihkan, format, urutkan, dan ubah teks seketika."
+    },
+    "developer": {
+      "name": "Alat Developer",
+      "shortName": "Developer",
+      "description": "Format, validasi, encode, decode, uji, dan konversi dengan aman."
+    }
+  },
+  "tools": {
+    "merge-pdf": {
+      "name": "Gabung PDF",
+      "description": "Gabungkan beberapa PDF sesuai urutan pilihan Anda.",
+      "title": "Gabung PDF Online Gratis"
+    },
+    "split-pdf": {
+      "name": "Pisah PDF",
+      "description": "Ambil satu halaman atau rentang halaman dari PDF.",
+      "title": "Pisah PDF Online Gratis"
+    },
+    "compress-pdf": {
+      "name": "Kompres PDF",
+      "description": "Perkecil ukuran PDF tanpa janji palsu.",
+      "title": "Kompres PDF Online Gratis"
+    },
+    "jpg-to-pdf": {
+      "name": "Ubah JPG ke PDF",
+      "description": "Jadikan gambar JPG atau PNG berurutan sebagai PDF.",
+      "title": "Ubah JPG ke PDF Gratis"
+    },
+    "word-to-pdf": {
+      "name": "Ubah Word ke PDF",
+      "description": "Ubah dokumen DOCX atau TXT menjadi PDF yang bisa diunduh.",
+      "title": "Ubah Word ke PDF Gratis"
+    },
+    "pdf-to-jpg": {
+      "name": "Ubah PDF ke JPG",
+      "description": "Jadikan halaman PDF sebagai gambar JPG berkualitas.",
+      "title": "Ubah PDF ke JPG Gratis"
+    },
+    "rotate-pdf": {
+      "name": "Putar PDF",
+      "description": "Putar halaman pilihan lalu simpan PDF yang sudah benar.",
+      "title": "Putar PDF Online Gratis"
+    },
+    "organize-pdf": {
+      "name": "Atur Halaman PDF",
+      "description": "Ubah urutan atau hapus halaman dengan menulis urutan baru.",
+      "title": "Atur Urutan Halaman PDF Gratis"
+    },
+    "watermark-pdf": {
+      "name": "Watermark PDF",
+      "description": "Tambahkan tanda air teks pada halaman PDF.",
+      "title": "Tambah Watermark PDF Gratis"
+    },
+    "protect-pdf": {
+      "name": "Kunci PDF",
+      "description": "Enkripsi PDF dengan kata sandi.",
+      "title": "Beri Password PDF Gratis"
+    },
+    "unlock-pdf": {
+      "name": "Buka Kunci PDF",
+      "description": "Hapus proteksi dari PDF yang boleh Anda buka.",
+      "title": "Hapus Password PDF Gratis"
+    },
+    "image-compressor": {
+      "name": "Kompres Gambar",
+      "description": "Perkecil ukuran gambar dengan pengatur kualitas.",
+      "title": "Kompres Foto Online Gratis"
+    },
+    "image-size-reducer": {
+      "name": "Perkecil Ukuran Foto",
+      "description": "Kurangi ukuran file gambar dan bandingkan penghematannya.",
+      "title": "Perkecil Ukuran Foto dalam KB Gratis"
+    },
+    "compress-image-to-20kb": {
+      "name": "Kompres Foto ke 20 KB",
+      "description": "Jadikan foto 20 KB atau kurang untuk formulir online.",
+      "title": "Kompres Foto Jadi 20 KB Gratis"
+    },
+    "compress-image-to-50kb": {
+      "name": "Kompres Foto ke 50 KB",
+      "description": "Jadikan foto 50 KB atau kurang dengan kualitas terbaik.",
+      "title": "Kompres Foto Jadi 50 KB Gratis"
+    },
+    "compress-image-to-100kb": {
+      "name": "Kompres Foto ke 100 KB",
+      "description": "Jadikan foto 100 KB atau kurang untuk unggah dan email.",
+      "title": "Kompres Foto Jadi 100 KB Gratis"
+    },
+    "background-remover": {
+      "name": "Hapus Background",
+      "description": "Hapus latar gambar dan unduh PNG transparan.",
+      "title": "Hapus Background Foto Gratis"
+    },
+    "image-resizer": {
+      "name": "Ubah Ukuran Gambar",
+      "description": "Atur dimensi yang tepat dengan rasio tetap.",
+      "title": "Ubah Ukuran Foto Online Gratis"
+    },
+    "jpg-to-png": {
+      "name": "Ubah JPG ke PNG",
+      "description": "Ubah gambar JPG menjadi file PNG tanpa penurunan kualitas.",
+      "title": "Ubah JPG ke PNG Gratis"
+    },
+    "png-to-jpg": {
+      "name": "Ubah PNG ke JPG",
+      "description": "Buat file JPG ringan dari gambar PNG.",
+      "title": "Ubah PNG ke JPG Gratis"
+    },
+    "webp-to-jpg": {
+      "name": "Ubah WebP ke JPG",
+      "description": "Ubah gambar WebP menjadi JPG yang didukung luas.",
+      "title": "Ubah WebP ke JPG Gratis"
+    },
+    "image-cropper": {
+      "name": "Potong Gambar",
+      "description": "Potong gambar dengan tepat sebelum diunduh.",
+      "title": "Potong Foto Online Gratis"
+    },
+    "image-rotator": {
+      "name": "Putar Gambar",
+      "description": "Putar atau balik gambar langsung di browser.",
+      "title": "Putar Foto Online Gratis"
+    },
+    "image-to-webp": {
+      "name": "Ubah Gambar ke WebP",
+      "description": "Ubah gambar umum menjadi format WebP.",
+      "title": "Ubah Gambar ke WebP Gratis"
+    },
+    "image-watermark": {
+      "name": "Watermark Foto",
+      "description": "Tambahkan teks Anda di sudut gambar.",
+      "title": "Tambah Watermark pada Foto Gratis"
+    },
+    "passport-photo": {
+      "name": "Buat Pas Foto",
+      "description": "Potong foto ke ukuran paspor dan cetak beberapa salinan dalam satu lembar.",
+      "title": "Buat Pas Foto Online Gratis"
+    },
+    "signature-resizer": {
+      "name": "Ubah Ukuran Tanda Tangan",
+      "description": "Bersihkan, potong, dan sesuaikan tanda tangan untuk formulir online.",
+      "title": "Ubah Ukuran Tanda Tangan Gratis"
+    },
+    "image-to-text": {
+      "name": "Gambar ke Teks",
+      "description": "Ambil teks dari foto dan hasil pindai dengan OCR.",
+      "title": "Ubah Gambar ke Teks (OCR) Gratis"
+    },
+    "word-counter": {
+      "name": "Penghitung Kata",
+      "description": "Hitung kata, karakter, baris, dan waktu baca.",
+      "title": "Hitung Jumlah Kata Online Gratis"
+    },
+    "character-counter": {
+      "name": "Penghitung Karakter",
+      "description": "Hitung karakter dengan dan tanpa spasi.",
+      "title": "Hitung Karakter Online Gratis"
+    },
+    "uppercase-converter": {
+      "name": "Ubah ke Huruf Besar",
+      "description": "Jadikan teks huruf kapital dalam sekali klik.",
+      "title": "Ubah Teks ke Huruf Kapital Gratis"
+    },
+    "lowercase-converter": {
+      "name": "Ubah ke Huruf Kecil",
+      "description": "Jadikan seluruh teks huruf kecil.",
+      "title": "Ubah Teks ke Huruf Kecil Gratis"
+    },
+    "title-case-converter": {
+      "name": "Format Judul",
+      "description": "Rapikan kapitalisasi judul.",
+      "title": "Ubah Teks ke Format Judul Gratis"
+    },
+    "remove-extra-spaces": {
+      "name": "Hapus Spasi Berlebih",
+      "description": "Bersihkan spasi ganda dan baris kosong.",
+      "title": "Hapus Spasi Ganda pada Teks Gratis"
+    },
+    "remove-duplicate-lines": {
+      "name": "Hapus Baris Duplikat",
+      "description": "Simpan satu salinan dari setiap baris.",
+      "title": "Hapus Baris Duplikat Online Gratis"
+    },
+    "text-reverser": {
+      "name": "Balik Teks",
+      "description": "Balik teks sehingga karakter terakhir menjadi pertama.",
+      "title": "Balik Tulisan Online Gratis"
+    },
+    "text-sorter": {
+      "name": "Urutkan Teks",
+      "description": "Urutkan baris menurut abjad atau angka.",
+      "title": "Urutkan Daftar Sesuai Abjad Gratis"
+    },
+    "reading-time-calculator": {
+      "name": "Waktu Baca",
+      "description": "Perkirakan durasi membaca dan berbicara.",
+      "title": "Kalkulator Waktu Baca Gratis"
+    },
+    "json-formatter": {
+      "name": "Format JSON",
+      "description": "Rapikan JSON satu baris menjadi mudah dibaca.",
+      "title": "JSON Formatter Online Gratis"
+    },
+    "json-validator": {
+      "name": "Validasi JSON",
+      "description": "Temukan kesalahan sintaks JSON.",
+      "title": "Validator JSON Online Gratis"
+    },
+    "base64-encoder": {
+      "name": "Encode Base64",
+      "description": "Encode teks UTF-8 menjadi Base64.",
+      "title": "Encode Base64 Online Gratis"
+    },
+    "base64-decoder": {
+      "name": "Decode Base64",
+      "description": "Ubah Base64 kembali menjadi teks.",
+      "title": "Decode Base64 Online Gratis"
+    },
+    "url-encoder": {
+      "name": "Encode URL",
+      "description": "Siapkan teks agar aman dipakai di URL.",
+      "title": "URL Encoder Online Gratis"
+    },
+    "url-decoder": {
+      "name": "Decode URL",
+      "description": "Decode teks URL berkode persen.",
+      "title": "URL Decoder Online Gratis"
+    },
+    "uuid-generator": {
+      "name": "Generator UUID",
+      "description": "Buat pengenal versi 4 yang aman.",
+      "title": "UUID Generator Online Gratis"
+    },
+    "timestamp-converter": {
+      "name": "Konverter Timestamp",
+      "description": "Ubah timestamp Unix dan tanggal.",
+      "title": "Konversi Unix Timestamp Gratis"
+    },
+    "regex-tester": {
+      "name": "Penguji Regex",
+      "description": "Uji ekspresi reguler tanpa menjalankan kode.",
+      "title": "Regex Tester Online Gratis"
+    },
+    "color-converter": {
+      "name": "Konverter Warna",
+      "description": "Ubah warna antara HEX, RGB, dan HSL.",
+      "title": "Konversi Kode Warna HEX ke RGB Gratis"
+    }
+  },
+  "details": {
+    "merge-pdf": "Menyatukan dua file PDF atau lebih menjadi satu. Gunakan tanda panah untuk menentukan file mana yang lebih dulu; semua halamannya masuk, lalu halaman file berikutnya.",
+    "split-pdf": "Mengambil halaman yang Anda pilih dari PDF dan menyimpannya sebagai PDF baru yang lebih kecil. Contohnya, 2-4 hanya berisi halaman 2, 3, dan 4.",
+    "compress-pdf": "Memperkecil ukuran file PDF, berguna saat email atau formulir membatasi ukuran. Masukkan target dalam KB; teks tetap tajam kecuali Anda memilih opsi kualitas lebih rendah untuk ukuran yang sangat kecil.",
+    "jpg-to-pdf": "Memasukkan gambar JPG atau PNG ke dalam satu PDF, satu gambar per halaman, sesuai urutan di daftar. Praktis untuk mengirim dokumen hasil pindai atau foto.",
+    "word-to-pdf": "Mengubah dokumen DOCX atau TXT menjadi PDF yang tampil sama di perangkat apa pun. Periksa pratinjau dulu, karena tata letak Word yang rumit bisa sedikit berubah.",
+    "pdf-to-jpg": "Menyimpan halaman PDF sebagai gambar JPG. Satu halaman diunduh sebagai satu gambar dan beberapa halaman sebagai ZIP; ketik 1-z untuk mengubah semua halaman.",
+    "rotate-pdf": "Membetulkan halaman yang miring atau terbalik. Hanya halaman yang ditulis di kotak yang diputar, jadi ketik 1-z untuk memutar seluruh dokumen.",
+    "organize-pdf": "Mengubah urutan halaman atau menghapus sebagian. Ketik halaman sesuai urutan yang diinginkan, misalnya 3,1,2; halaman yang tidak ditulis tidak masuk ke file baru.",
+    "watermark-pdf": "Mencap tulisan Anda, seperti RAHASIA atau nama perusahaan, secara diagonal di setiap halaman. Tanda air ditambahkan sebagai gambar sehingga tidak bisa diseleksi seperti teks biasa.",
+    "protect-pdf": "Mengunci PDF dengan kata sandi sehingga hanya yang mengetahuinya bisa membuka. Simpan baik-baik, karena kata sandi tidak bisa dipulihkan.",
+    "unlock-pdf": "Menghapus kata sandi dari PDF yang memang boleh Anda buka, sehingga tidak perlu mengetiknya setiap kali. Anda harus tahu kata sandi saat ini.",
+    "image-compressor": "Menurunkan ukuran file foto dengan pengatur kualitas: kualitas lebih rendah berarti file lebih kecil. Hasilnya JPG, jadi area transparan menjadi putih.",
+    "image-size-reducer": "Mengompres gambar agar muat di ukuran KB yang Anda tulis dan menunjukkan berapa yang dihemat. Hasilnya JPG.",
+    "compress-image-to-20kb": "Menjadikan foto 20 KB atau kurang dalam sekali klik, batas yang sering diminta formulir lamaran, ujian, dan pendaftaran. Foto yang sangat besar juga bisa diperkecil lebar dan tingginya.",
+    "compress-image-to-50kb": "Menjadikan foto 50 KB atau kurang dengan kualitas terbaik yang muat. Berguna untuk pendaftaran online dan foto profil.",
+    "compress-image-to-100kb": "Menjadikan foto 100 KB atau kurang, detail tetap bagus dan cepat diunggah atau dikirim.",
+    "background-remover": "Memotong orang atau benda dan menghapus semua yang ada di belakangnya, hasilnya PNG berlatar transparan. Saat pertama kali, model pemotong diunduh sehingga lebih lama.",
+    "image-resizer": "Mengubah lebar dan tinggi gambar dalam piksel. Kunci rasio agar gambar tidak terlihat gepeng.",
+    "jpg-to-png": "Mengubah JPG ke format PNG untuk situs atau aplikasi yang memintanya. Ukuran file biasanya bertambah dan latar transparan tidak dibuat.",
+    "png-to-jpg": "Mengubah PNG menjadi JPG yang umumnya jauh lebih kecil dan bisa dipakai hampir di mana saja. Area transparan menjadi putih.",
+    "webp-to-jpg": "Mengubah gambar WebP, yang sering tersimpan dari situs web, menjadi JPG yang diterima aplikasi lama dan formulir.",
+    "image-cropper": "Membuang tepi gambar. Pilih seberapa banyak yang disimpan lalu geser potongan ke kiri, kanan, atas, atau bawah; bentuknya sama dengan aslinya.",
+    "image-rotator": "Memutar gambar 90, 180, atau 270 derajat, atau mencerminkannya secara horizontal atau vertikal. Cocok untuk foto ponsel yang miring.",
+    "image-to-webp": "Mengubah gambar ke WebP, format modern yang tetap bagus dengan ukuran lebih kecil sehingga situs lebih cepat dimuat.",
+    "image-watermark": "Menulis nama atau merek Anda di sudut kanan bawah gambar agar orang tahu itu milik Anda.",
+    "passport-photo": "Memotong foto ke ukuran paspor atau visa dan bisa menyusun beberapa salinan di kertas 4 × 6 inci untuk dicetak. Latar tidak diubah, jadi berfotolah di depan latar polos.",
+    "signature-resizer": "Membersihkan latar kertas dari foto tanda tangan dan menyesuaikannya ke ukuran piksel dan KB yang diminta formulir online.",
+    "image-to-text": "Membaca tulisan cetak pada foto, hasil pindai, atau tangkapan layar menjadi teks yang bisa disalin dan diedit. Mendukung bahasa Inggris, Urdu, Hindi, dan Arab; gambar yang jelas hasilnya paling baik.",
+    "word-counter": "Memberi tahu jumlah kata, karakter, dan baris pada teks serta lama membacanya. Berguna untuk esai, unggahan, dan tugas dengan batas kata.",
+    "character-counter": "Menghitung setiap huruf, angka, dan simbol, dengan dan tanpa spasi. Membantu untuk SMS, bio, dan judul yang dibatasi.",
+    "uppercase-converter": "Mengubah seluruh teks menjadi HURUF KAPITAL tanpa perlu mengetik ulang.",
+    "lowercase-converter": "Mengubah seluruh teks menjadi huruf kecil. Praktis saat mengetik dengan Caps Lock menyala.",
+    "title-case-converter": "Membuat Huruf Pertama Setiap Kata Menjadi Kapital untuk judul. Kata pendek bahasa Inggris seperti “of” dan “the” tetap kecil.",
+    "remove-extra-spaces": "Merapikan teks dengan menghapus spasi ganda, spasi di awal atau akhir baris, dan baris kosong berulang.",
+    "remove-duplicate-lines": "Menghapus baris yang muncul lebih dari sekali dan menyimpan yang pertama. Cocok untuk merapikan daftar nama, email, atau nomor.",
+    "text-reverser": "Membalik teks sehingga karakter terakhir muncul lebih dulu. Contohnya, “halo” menjadi “olah”.",
+    "text-sorter": "Menyusun baris dari A ke Z dan mengurutkan angka secara wajar, sehingga item 2 berada sebelum item 10.",
+    "reading-time-calculator": "Memperkirakan lama membaca teks dalam hati dan membacakannya. Berguna untuk pidato, video, dan artikel blog.",
+    "json-formatter": "Mengubah JSON yang padat dalam satu baris menjadi baris berindentasi rapi yang mudah dibaca dan diperiksa.",
+    "json-validator": "Memeriksa apakah JSON Anda ditulis dengan benar dan, jika tidak, menunjukkan letak kesalahannya.",
+    "base64-encoder": "Mengubah teks menjadi Base64, kumpulan karakter aman untuk mengirim data dalam kode dan email. Ini bukan enkripsi: siapa pun bisa mendekodenya.",
+    "base64-decoder": "Mengubah string Base64 kembali menjadi teks asli yang bisa dibaca.",
+    "url-encoder": "Mengganti spasi dan karakter khusus dengan kode seperti %20 agar nilai bisa aman ditaruh di dalam alamat web.",
+    "url-decoder": "Mengubah kode seperti %20 pada tautan kembali menjadi karakter biasa agar mudah dibaca.",
+    "uuid-generator": "Membuat ID unik acak, hingga 100 sekaligus, untuk data basis data, file, atau pengujian.",
+    "timestamp-converter": "Mengubah timestamp Unix seperti 1700000000 menjadi tanggal dan jam biasa, atau tanggal menjadi timestamp.",
+    "regex-tester": "Mencoba pola pencarian pada teks contoh dan menampilkan setiap kecocokan beserta posisinya, agar bisa diperbaiki sebelum dipakai di kode.",
+    "color-converter": "Mengubah kode warna antara HEX, RGB, dan HSL untuk desain dan CSS."
+  },
+  "nav": {
+    "primary": "Navigasi utama",
+    "mobile": "Navigasi seluler",
+    "searchShort": "Cari alat…",
+    "searchCount": "Cari {count} alat…",
+    "searchLabel": "Cari alat",
+    "allTools": "Semua alat",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "browseAll": "Lihat semua {count}",
+    "toolsCount": "{count} alat",
+    "popular": "Populer",
+    "toggleTheme": "Ganti tema warna",
+    "logo": "Beranda ToolAura",
+    "language": "Bahasa"
+  },
+  "search": {
+    "placeholder": "Cari {count} alat…",
+    "label": "Cari alat",
+    "matching": "Alat yang cocok",
+    "clear": "Hapus pencarian",
+    "noMatch": "Tidak ada alat yang cocok dengan “{query}”.",
+    "noMatchHint": "Tidak ada alat yang cocok dengan “{query}”. Coba kata seperti “pdf”, “ukuran”, atau “json”.",
+    "results": "{count, plural, other {# hasil}}",
+    "popular": "Alat populer",
+    "tools": "Alat",
+    "navigate": "pindah",
+    "open": "buka",
+    "close": "tutup"
+  },
+  "footer": {
+    "askTitle": "Ada alat yang belum tersedia?",
+    "askText": "Ceritakan apa yang ingin Anda lakukan, kami akan mempertimbangkan menambahkannya.",
+    "searchTools": "Cari alat",
+    "suggest": "Usulkan alat",
+    "blurb": "Alat browser gratis untuk urusan file kecil sehari-hari. Tanpa akun, tanpa unggah.",
+    "categories": "Kategori",
+    "popular": "Populer",
+    "company": "Tentang",
+    "legal": "Hukum",
+    "about": "Tentang kami",
+    "contact": "Kontak",
+    "faq": "FAQ",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan",
+    "disclaimer": "Penafian",
+    "copyright": "© 2026 ToolAura",
+    "backToTop": "Kembali ke atas"
+  },
+  "home": {
+    "kicker": "{count} alat gratis. Tanpa akun.",
+    "heroFirst": "Gabung PDF,",
+    "heroMarked": "perkecil foto",
+    "heroComma": ",",
+    "heroLast": "rapikan teks.",
+    "subtitle": "Alat sederhana yang berjalan langsung di browser. File tetap di perangkat Anda dan tidak perlu mendaftar.",
+    "trySearch": "Coba “20kb”, “pdf”, atau “jpg”.",
+    "mostUsed": "Paling sering dipakai",
+    "browseEverything": "Lihat semua",
+    "marquee": "Lihat semua alat",
+    "jobsTitle": "Biasanya dipakai untuk",
+    "jobsText": "Kebanyakan kunjungan hanya untuk satu tugas cepat. Jika tugas Anda ada di daftar ini, cukup satu klik.",
+    "jobs": {
+      "photo20": "Membuat foto di bawah 20 KB untuk formulir lamaran atau pendaftaran",
+      "merge": "Menggabungkan halaman hasil pindai menjadi satu PDF",
+      "passport": "Membuat pas foto untuk dicetak di rumah",
+      "signature": "Menyesuaikan tanda tangan untuk pendaftaran online",
+      "word": "Mengubah file Word menjadi PDF sebelum dikirim",
+      "ocr": "Menyalin teks dari tangkapan layar atau foto halaman"
+    },
+    "byType": "Telusuri menurut jenis",
+    "privacyTitle": "File Anda tidak keluar dari komputer",
+    "privacyText": "Kebanyakan situs seperti ini mengunggah apa pun yang Anda berikan ke server. ToolAura tidak. Pekerjaan PDF, gambar, dan teks berlangsung di dalam tab browser Anda, jadi tidak ada yang bisa kami simpan, bagikan, atau hilangkan.",
+    "questions": "Pertanyaan",
+    "faq": {
+      "q1": "Benar-benar gratis?",
+      "a1": "Ya. Tanpa daftar, tanpa masa percobaan, dan tanpa batas harian.",
+      "q2": "Apakah file saya diunggah?",
+      "a2": "Tidak. Prosesnya terjadi di tab browser, jadi file tetap di komputer atau ponsel Anda. Gambar ke Teks dan Hapus Background mengunduh file pendukung saat pertama dipakai, tetapi gambar Anda tetap tidak dikirim ke mana pun.",
+      "q3": "Mengapa file saya tidak mengecil?",
+      "a3": "Sebagian file sudah sekecil mungkin tanpa terlihat lebih buruk. Jika begitu, alat akan memberi tahu, bukan memberikan salinan yang lebih buram.",
+      "q4": "Bisa di ponsel?",
+      "a4": "Bisa. PDF atau foto yang sangat besar bisa lambat di ponsel lama, karena ponsel itu yang bekerja."
+    },
+    "example": {
+      "label": "Contoh",
+      "file": "foto_formulir.jpg",
+      "pixels": "4032 × 3024 piksel",
+      "before": "Sebelum",
+      "beforeSize": "3,8 MB",
+      "after": "Sesudah",
+      "afterSize": "19 KB"
+    }
+  },
+  "category": {
+    "breadcrumb": "Jejak navigasi",
+    "home": "Beranda",
+    "intro": "{description} {count} alat, semuanya gratis.",
+    "allHeading": "Semua alat {name}"
+  },
+  "toolPage": {
+    "breadcrumb": "Jejak navigasi",
+    "home": "Beranda",
+    "badge": "Berjalan di browser Anda. Gratis, tanpa daftar.",
+    "what": "Fungsi alat ini",
+    "how": "Cara kerja",
+    "step1": "Pilih file, atau tempel teks Anda.",
+    "step2": "Ubah pengaturan bila perlu. Pengaturan bawaan sudah cocok untuk kebanyakan orang.",
+    "step3": "Unduh atau salin hasilnya. Kami tidak menyimpan apa pun.",
+    "questions": "Pertanyaan",
+    "freeQ": "Apakah {name} gratis?",
+    "freeA": "Ya, sepenuhnya. Anda juga tidak perlu akun.",
+    "keepQ": "Apakah kalian menyimpan salinan file saya?",
+    "keepA": "Tidak. File diproses di dalam browser dan tidak pernah dikirim ke kami, jadi tidak ada yang disimpan.",
+    "downloadQ": "Bisakah hasilnya diunduh?",
+    "downloadA": "Bisa. Alat file menyediakan unduhan, dan alat teks memungkinkan Anda menyalin hasil atau menyimpannya sebagai file.",
+    "more": "Alat {name} lainnya"
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "description": "Alasan ToolAura ada: alat file gratis yang berjalan di browser, tanpa daftar dan tanpa unggah.",
+    "heading": "Mengapa ToolAura ada",
+    "intro": "Urusan file kecil tidak seharusnya butuh akun, unggahan, atau tanda air.",
+    "startTitle": "Awalnya",
+    "startText": "Anda perlu menggabungkan dua PDF, atau membuat foto di bawah 50 KB untuk formulir, dan setiap situs meminta Anda mengunggah file, mendaftar, atau menerima tanda air. ToolAura adalah kumpulan alat yang ingin kami pakai sendiri: gratis, cepat, dan berjalan di browser Anda.",
+    "careTitle": "Yang kami utamakan",
+    "care1": "File tetap di perangkat Anda. Tidak ada yang diunggah ke kami.",
+    "care2": "Jika sebuah alat tidak bisa mengerjakan sesuatu dengan baik, ia harus mengatakannya.",
+    "care3": "Harus berjalan di ponsel lama maupun laptop.",
+    "care4": "Pesan kesalahan ditulis dengan bahasa yang jelas."
+  },
+  "contact": {
+    "title": "Kontak",
+    "description": "Hubungi tim ToolAura untuk masukan, kendala, atau pertanyaan privasi.",
+    "heading": "Hubungi kami",
+    "intro": "Menemukan bug, ingin alat baru, atau punya pertanyaan privasi? Kirim email kepada kami.",
+    "emailTitle": "Email",
+    "noEmail": "Pemilik situs belum mengatur alamat kontak publik. Isi <code>CONTACT_EMAIL</code> sebelum diluncurkan untuk mengaktifkan cara kontak ini.",
+    "reportTitle": "Melaporkan masalah",
+    "reportText": "Jika ada yang rusak, beri tahu alat, browser dan perangkat apa, serta apa yang Anda lakukan sebelumnya. Mohon jangan melampirkan dokumen pribadi."
+  },
+  "faqPage": {
+    "title": "Pertanyaan yang Sering Diajukan",
+    "description": "Jawaban tentang akun, privasi, penanganan file, dan unduhan di ToolAura.",
+    "heading": "FAQ",
+    "intro": "Jawaban singkat untuk yang paling sering ditanyakan.",
+    "q1": "Apakah perlu akun?",
+    "a1": "Tidak. Buka alatnya dan langsung pakai.",
+    "q2": "Di mana file saya diproses?",
+    "a2": "Di dalam browser, di perangkat Anda sendiri. File tidak diunggah ke kami.",
+    "q3": "Apakah ada file saya yang disimpan?",
+    "a3": "Tidak. Karena tidak ada yang diunggah, tidak ada yang bisa kami simpan.",
+    "q4": "Bagaimana mengambil hasilnya?",
+    "a4": "Alat file menyediakan unduhan. Alat teks memungkinkan Anda menyalin hasil atau menyimpannya sebagai file .txt.",
+    "q5": "Bisa di ponsel?",
+    "a5": "Bisa. File yang sangat besar bisa lambat di ponsel lama, karena ponsel itu yang bekerja."
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "description": "Bagaimana ToolAura dirancang menangani file, teks, analitik, dan layanan pihak ketiga.",
+    "heading": "Kebijakan Privasi",
+    "intro": "Templat siap luncur ini harus ditinjau dan disesuaikan oleh pemilik situs sesuai layanan yang diaktifkan di produksi.",
+    "h1": "File dan teks",
+    "p1": "ToolAura dirancang untuk memproses konten secara lokal di browser bila memungkinkan. Pemrosesan lokal berarti konten yang dipilih tidak perlu keluar dari perangkat Anda. Alat yang memerlukan server harus menyatakannya sebelum Anda melanjutkan.",
+    "h2": "Pemrosesan sementara",
+    "p2": "Jika suatu fitur memerlukan server, konten hanya boleh disimpan selama diperlukan untuk menyelesaikan permintaan lalu dihapus otomatis. Isi dokumen pribadi tidak boleh ditulis ke log aplikasi.",
+    "h3": "Preferensi dan analitik",
+    "p3": "Preferensi yang tidak sensitif seperti tema dapat disimpan di perangkat Anda. Sebelum mengaktifkan analitik, iklan, atau alat persetujuan, pemilik harus memperbarui kebijakan ini dengan penyedia, tujuan, masa simpan, dan pilihan pengguna yang sebenarnya.",
+    "h4": "Kontak",
+    "p4": "Pertanyaan privasi dapat dikirim melalui cara kontak di halaman Kontak."
+  },
+  "terms": {
+    "title": "Syarat dan Ketentuan",
+    "description": "Ketentuan penggunaan alat online ToolAura.",
+    "heading": "Syarat dan Ketentuan",
+    "intro": "Ketentuan umum ini adalah titik awal dan harus ditinjau sesuai yurisdiksi pemilik sebelum diluncurkan ke publik.",
+    "h1": "Penggunaan yang diperbolehkan",
+    "p1": "Gunakan ToolAura hanya untuk konten yang berhak Anda proses. Jangan memakai layanan untuk melanggar hukum, hak, kontrol keamanan, atau ketersediaan platform.",
+    "h2": "Konten Anda",
+    "p2": "Anda bertanggung jawab atas file dan teks yang diberikan serta memeriksa hasil sebelum mengandalkannya.",
+    "h3": "Ketersediaan",
+    "p3": "Fitur dapat berubah atau sementara tidak tersedia. ToolAura tidak menjamin setiap hasil cocok untuk tujuan hukum, keuangan, medis, atau profesional apa pun.",
+    "h4": "Layanan pihak ketiga",
+    "p4": "Penyedia analitik, iklan, atau hosting opsional dapat memiliki ketentuan sendiri bila layanannya diaktifkan."
+  },
+  "disclaimer": {
+    "title": "Penafian",
+    "description": "Batasan penting atas hasil dan informasi ToolAura.",
+    "heading": "Penafian",
+    "intro": "ToolAura menyediakan utilitas umum, bukan nasihat profesional atau hasil yang dijamin.",
+    "h1": "Periksa setiap hasil",
+    "p1": "Konversi, kompresi, dan pengubahan teks dapat menimbulkan kesalahan atau perubahan format. Simpan salinan asli dan periksa hasil sebelum dipakai.",
+    "h2": "Dokumen penting",
+    "p2": "Jangan jadikan file hasil konversi atau ubahan sebagai satu-satunya salinan informasi hukum, keuangan, medis, atau penting lainnya.",
+    "h3": "Kompatibilitas browser",
+    "p3": "Hasil dapat berbeda tergantung kemampuan browser, memori perangkat, dan struktur file sumber."
+  },
+  "ui": {
+    "copy": "Salin hasil",
+    "copied": "Tersalin",
+    "download": "Unduh .{ext}",
+    "startOver": "Mulai lagi",
+    "errorTitle": "Tidak dapat memproses",
+    "result": "Hasil",
+    "processed": "Sudah diproses dan siap dipakai",
+    "codeOutput": "Hasil kode",
+    "textOutput": "Hasil teks",
+    "dateTime": "TANGGAL & WAKTU",
+    "matches": "KECOCOKAN",
+    "color": "WARNA",
+    "targetTooSmall": "Target ukuran terlalu kecil untuk gambar ini. Coba angka yang sedikit lebih besar.",
+    "encodeFail": "Browser tidak dapat menyimpan gambar ini.",
+    "resizeFail": "Browser ini tidak bisa mengubah ukuran canvas.",
+    "canvasFail": "Browser ini tidak mendukung canvas."
+  },
+  "text": {
+    "label": "Teks Anda",
+    "placeholder": "Tempel atau ketik teks di sini…",
+    "stats": "<b>{words}</b> kata · <b>{chars}</b> karakter · <b>{lines}</b> baris",
+    "process": "Proses teks",
+    "meta": "{count} karakter pada hasil",
+    "wordCounter": "Kata: {words}\nKarakter: {chars}\nKarakter tanpa spasi: {noSpaces}\nBaris: {lines}\nPerkiraan waktu baca: {minutes} menit",
+    "characterCounter": "Karakter: {chars}\nTanpa spasi: {noSpaces}\nKata: {words}\nBaris: {lines}",
+    "readingTime": "Kata: {words}\nWaktu baca (225 kpm): {readMin} menit {readSec} detik\nWaktu bicara (130 kpm): {speakMin} menit {speakSec} detik",
+    "titleAnalysis": "Analisis teks selesai",
+    "titleDuplicates": "Baris duplikat dihapus",
+    "titleSpacing": "Spasi dirapikan",
+    "titleSorted": "Teks diurutkan",
+    "titleConverted": "Teks diubah"
+  },
+  "developer": {
+    "regexLabel": "Ekspresi reguler",
+    "regexPlaceholder": "mis. \\\\b[A-Z]\\\\w+",
+    "flags": "Flag",
+    "testText": "Teks uji",
+    "howMany": "Berapa UUID?",
+    "colorValue": "Nilai warna",
+    "input": "Masukan",
+    "valuePlaceholder": "Masukkan nilai di sini…",
+    "colorPlaceholder": "#4F46E5, rgb(79, 70, 229), atau hsl(243, 75%, 59%)",
+    "validate": "Validasi JSON",
+    "test": "Uji regex",
+    "process": "Proses",
+    "errorRgb": "Kanal RGB harus antara 0 dan 255.",
+    "errorHsl": "Saturasi dan kecerahan HSL harus antara 0% dan 100%.",
+    "errorColor": "Masukkan warna dalam notasi HEX, rgb(…), atau hsl(…).",
+    "errorDate": "Masukkan timestamp Unix atau tanggal yang valid.",
+    "errorGeneric": "Masukan tidak dapat diproses.",
+    "timestamp": "ISO: {iso}\nLokal: {local}\nDetik Unix: {seconds}\nMilidetik Unix: {milliseconds}",
+    "match": "{number}. “{match}” pada posisi {index}",
+    "noMatches": "Tidak ada kecocokan.",
+    "titleValid": "JSON valid",
+    "titleFormatted": "JSON sudah dirapikan",
+    "titleRegex": "Uji regex selesai",
+    "titleUuid": "UUID dibuat",
+    "titleColor": "Nilai warna hasil konversi",
+    "titleDecoded": "Hasil decode",
+    "titleEncoded": "Hasil encode",
+    "titleConverted": "Hasil konversi",
+    "metaValid": "Sintaks valid",
+    "metaLines": "{count, plural, other {# baris hasil}}",
+    "metaUuid": "{count, plural, other {# pengenal dibuat}}",
+    "metaChars": "{count} karakter pada hasil"
+  },
+  "pdf": {
+    "onlyImages": "Hanya gambar JPG dan PNG yang didukung.",
+    "onlyPdf": "Hanya file PDF yang didukung.",
+    "tooBig": "{name} melebihi batas 50 MB per file.",
+    "chooseFile": "Pilih file",
+    "chooseFiles": "Pilih file",
+    "acceptImages": "JPG atau PNG · maks. 50 MB per file · diproses di perangkat",
+    "acceptPdf": "PDF · maks. 50 MB per file · diproses di perangkat",
+    "moveUp": "Naikkan",
+    "moveDown": "Turunkan",
+    "remove": "Hapus",
+    "pageOrder": "Urutan halaman baru",
+    "pageSelection": "Pilihan halaman",
+    "rangePlaceholder": "1-3,5 atau z-1",
+    "rangeHint": "Contoh: 1-3,5 · z berarti halaman terakhir · z-1 membalik urutan",
+    "targetLabel": "Target ukuran (KB)",
+    "targetPlaceholder": "mis. 500",
+    "targetHint": "1 MB = 1024 KB. Teks tetap tajam dan gambar tetap bagus, sehingga ukuran yang sangat kecil mungkin tidak tercapai.",
+    "rotation": "Rotasi",
+    "cw90": "90° searah jarum jam",
+    "r180": "180°",
+    "cw270": "270° searah jarum jam",
+    "watermarkText": "Teks tanda air",
+    "watermarkDefault": "RAHASIA",
+    "opacity": "Opasitas",
+    "newPassword": "Kata sandi baru",
+    "currentPassword": "Kata sandi saat ini",
+    "jpgQuality": "Kualitas JPG",
+    "processing": "Memproses…",
+    "process": "Proses PDF",
+    "download": "Unduh hasil",
+    "clear": "Bersihkan",
+    "ready": "Hasil siap diunduh",
+    "shortfall": "<strong>Ukuran file {size}, di atas {target} KB yang Anda minta.</strong> Unduhan di atas menjaga kualitas. Jika ukuran lebih penting, perkecil dengan kualitas lebih rendah.",
+    "makeUnder": "Jadikan di bawah {target} KB",
+    "mergeMin": "Pilih minimal dua file PDF untuk digabung.",
+    "targetMin": "Masukkan target minimal 1 KB, atau kosongkan.",
+    "originalKept": "File asli dipertahankan: ukurannya sudah di bawah {size}.",
+    "saved": "Hemat {size} ({percent}%).",
+    "efficient": "PDF ini sudah efisien, jadi file asli dipertahankan.",
+    "restricted": "{summary} PDF ini memiliki pembatasan keamanan sehingga tidak bisa diperkecil. Gunakan Buka Kunci PDF dengan kata sandinya terlebih dahulu, lalu kompres.",
+    "missed": "{summary} Tidak bisa mencapai {size} tanpa merusak kualitas.",
+    "flattened": "{summary} Halaman disimpan sebagai gambar agar mencapai ukuran Anda, sehingga teks tidak bisa lagi diseleksi.",
+    "lowered": "{summary} Kualitas gambar diturunkan agar mencapai ukuran Anda; teks tetap tajam.",
+    "localRender": "Halaman diproses di browser Anda.",
+    "enterWatermark": "Masukkan teks tanda air.",
+    "passwordMin": "Gunakan kata sandi minimal 4 karakter.",
+    "protected": "Proteksi kata sandi AES-256 diterapkan di perangkat Anda dengan QPDF.",
+    "enterPassword": "Masukkan kata sandi PDF saat ini.",
+    "unlocked": "Proteksi kata sandi dihapus setelah verifikasi berhasil.",
+    "unavailable": "Operasi PDF ini tidak tersedia.",
+    "unable": "PDF ini tidak dapat diproses.",
+    "pictureFail": "Gambar tidak dapat disimpan.",
+    "renderFail": "Halaman tidak bisa digambar di browser ini.",
+    "pageFail": "Halaman tidak dapat disimpan.",
+    "ranges": "Gunakan rentang halaman seperti 1-3,5.",
+    "outside": "Halaman yang dipilih tidak ada di dokumen ini.",
+    "conversionFail": "Browser ini tidak bisa mengonversi gambar.",
+    "pngFail": "Gambar PNG tidak bisa diubah ke JPEG.",
+    "smallest": "PDF ini tidak bisa sekecil itu. Ukuran terkecil sekitar {size}."
+  },
+  "image": {
+    "wrongType": "Pilih gambar JPG, PNG, atau WebP.",
+    "tooBig": "Ukuran gambar maksimal 25 MB.",
+    "decode": "Browser tidak dapat membaca gambar ini.",
+    "targetRange": "Masukkan target antara 1 KB dan 25.600 KB.",
+    "unable": "Gambar tidak dapat diproses.",
+    "bgInfo": "Model penghapus latar diunduh saat pertama dipakai, lalu gambar diproses di perangkat Anda. Rambut halus dan benda transparan mungkin perlu dirapikan.",
+    "choose": "Pilih atau seret gambar",
+    "accepts": "JPG, PNG, atau WebP · maksimal 25 MB",
+    "original": "Asli",
+    "result": "Hasil",
+    "processToPreview": "Proses untuk melihat",
+    "noResult": "Belum ada hasil",
+    "previewAlt": "Pratinjau {title}",
+    "width": "Lebar",
+    "height": "Tinggi",
+    "lock": "Kunci rasio",
+    "quality": "Kualitas",
+    "presetNote": "Hasilnya JPG berukuran <strong>{kb} KB atau lebih kecil</strong> dengan kualitas tertinggi yang muat. Foto yang sangat besar hanya diperkecil bila perlu.",
+    "targetLabel": "Ukuran hasil (KB)",
+    "targetHint": "Hasil akan sama atau di bawah ukuran ini dengan kualitas setinggi mungkin.",
+    "rotation": "Rotasi",
+    "noRotation": "Tanpa rotasi",
+    "cw90": "90° searah jarum jam",
+    "r180": "180°",
+    "cw270": "270° searah jarum jam",
+    "flipX": "Balik horizontal",
+    "flipY": "Balik vertikal",
+    "cropSize": "Ukuran potongan",
+    "cropX": "Posisi horizontal",
+    "cropY": "Posisi vertikal",
+    "watermarkText": "Teks tanda air",
+    "watermarkDefault": "© ToolAura",
+    "preparing": "Menyiapkan model dan menghapus latar… {progress}",
+    "removing": "Menghapus latar…",
+    "processing": "Memproses…",
+    "removeBackground": "Hapus latar",
+    "process": "Proses gambar",
+    "download": "Unduh",
+    "clear": "Bersihkan",
+    "ready": "Gambar siap diunduh",
+    "originalKept": "file asli dipertahankan, sudah di bawah {size}",
+    "sizeDetails": "{width} × {height}px · kualitas {quality}% · target {size}",
+    "smaller": "{percent}% lebih kecil",
+    "compact": "Sudah ringkas"
+  },
+  "passport": {
+    "preset35": "35 × 45 mm — Inggris, Uni Eropa, dan banyak negara lain",
+    "preset51": "2 × 2 inci (51 × 51 mm) — Amerika Serikat dan visa bergaya AS",
+    "preset33": "33 × 48 mm — Tiongkok",
+    "preset50": "50 × 70 mm — Kanada",
+    "presetCustom": "Ukuran sendiri (mm)",
+    "info": "Gunakan foto menghadap depan dengan latar polos dan terang. Persyaratan tiap negara dan kantor berbeda, jadi selalu periksa ukuran resmi, tinggi kepala, dan warna latar sebelum mencetak atau mengunggah.",
+    "choose": "Pilih foto",
+    "accepts": "JPG, PNG, atau WebP · maksimal 25 MB · diproses di perangkat",
+    "wrongType": "Pilih foto JPG, PNG, atau WebP.",
+    "tooBig": "Ukuran foto maksimal 25 MB.",
+    "decode": "Browser tidak dapat membaca foto ini.",
+    "createFail": "Foto tidak dapat dibuat.",
+    "sheetFail": "Lembar cetak tidak dapat dibuat.",
+    "sheetTooLarge": "Ukuran foto ini terlalu besar untuk kertas 4 × 6 inci.",
+    "previewLabel": "Pratinjau pas foto",
+    "dimensions": "{width} × {height}px · {widthMm} × {heightMm} mm",
+    "guideSuffix": " · posisikan wajah di dalam panduan",
+    "photoSize": "Ukuran foto",
+    "widthMm": "Lebar (mm)",
+    "heightMm": "Tinggi (mm)",
+    "range": "Lebar dan tinggi harus antara 10 dan 100 mm.",
+    "zoom": "Perbesar",
+    "posX": "Posisi horizontal",
+    "posY": "Posisi vertikal",
+    "maxKb": "Ukuran file maksimal (KB)",
+    "noLimit": "Tanpa batas",
+    "maxHint": "Untuk formulir online, mis. 50 atau 100",
+    "guide": "Tampilkan panduan wajah (hanya pratinjau)",
+    "download": "Unduh foto",
+    "sheet": "Unduh lembar cetak 4 × 6",
+    "clear": "Bersihkan",
+    "downloaded": "Terunduh",
+    "details": "{widthMm} × {heightMm} mm · {width} × {height}px pada {dpi} DPI",
+    "reduced": "{width} × {height}px (diperkecil agar muat {kb} KB)",
+    "sheetDetails": "{copies} salinan pada kertas 4 × 6 inci, {dpi} DPI. Cetak pada skala 100%"
+  },
+  "signature": {
+    "presetCustom": "Ukuran sendiri (px)",
+    "wrongType": "Pilih gambar JPG, PNG, atau WebP berisi tanda tangan Anda.",
+    "tooBig": "Ukuran gambar maksimal 25 MB.",
+    "decode": "Browser tidak dapat membaca gambar ini.",
+    "createFail": "Tanda tangan tidak dapat dibuat.",
+    "info": "Tanda tangani di kertas putih polos dengan pena gelap, lalu foto lurus dan terang. Periksa ukuran piksel dan batas file yang diminta formulir.",
+    "choose": "Pilih foto atau pindaian tanda tangan",
+    "accepts": "JPG, PNG, atau WebP · maksimal 25 MB · diproses di perangkat",
+    "previewLabel": "Pratinjau tanda tangan",
+    "actualSize": "Ukuran hasil: {width} × {height}px",
+    "outputSize": "Ukuran hasil",
+    "width": "Lebar (px)",
+    "height": "Tinggi (px)",
+    "range": "Lebar harus 20–3000 px dan tinggi 10–3000 px.",
+    "format": "Format",
+    "jpg": "JPG (latar putih)",
+    "png": "PNG (latar transparan)",
+    "maxKb": "Ukuran file maksimal (KB)",
+    "noLimit": "Tanpa batas",
+    "ink": "Warna tinta",
+    "inkOriginal": "Tetap asli",
+    "inkBlack": "Hitam",
+    "inkBlue": "Biru",
+    "cleanupStrength": "Kekuatan pembersihan latar",
+    "cleanupHint": "Naikkan jika bayangan kertas masih ada; turunkan jika garis tipis hilang.",
+    "cleanup": "Bersihkan latar kertas",
+    "trim": "Pangkas ruang kosong",
+    "download": "Unduh tanda tangan",
+    "clear": "Bersihkan",
+    "downloaded": "Tanda tangan diunduh",
+    "details": "{width} × {height}px · {format}",
+    "reduced": "{width} × {height}px (diperkecil agar muat {kb} KB) · JPG"
+  },
+  "ocr": {
+    "eng": "Inggris",
+    "urd": "Urdu",
+    "engUrd": "Inggris + Urdu",
+    "hin": "Hindi",
+    "ara": "Arab",
+    "loadingCore": "Memuat mesin OCR",
+    "starting": "Menyalakan mesin OCR",
+    "languageData": "Mengunduh data bahasa",
+    "preparing": "Menyiapkan",
+    "reading": "Membaca teks",
+    "working": "Bekerja",
+    "wrongType": "Pilih gambar JPG, PNG, atau WebP.",
+    "tooBig": "Ukuran gambar maksimal 20 MB.",
+    "noText": "Tidak ada teks yang terbaca. Coba gambar yang lebih tajam, terang, dengan huruf lebih besar.",
+    "failed": "Teks tidak dapat diambil dari gambar ini.",
+    "info": "Mesin OCR dan data bahasa diunduh saat pertama dipakai, lalu gambar dibaca di perangkat Anda dan tidak diunggah. Teks cetak paling akurat; tulisan tangan atau huruf hias mungkin tidak terbaca.",
+    "choose": "Pilih gambar berisi teks",
+    "accepts": "JPG, PNG, atau WebP · maksimal 20 MB · diproses di perangkat",
+    "image": "Gambar",
+    "previewAlt": "Pratinjau gambar terpilih",
+    "language": "Bahasa teks",
+    "extracting": "Mengambil teks…",
+    "extract": "Ambil teks",
+    "clear": "Bersihkan",
+    "title": "Teks berhasil diambil",
+    "meta": "{count} karakter · rata-rata keyakinan {confidence}%"
+  },
+  "word": {
+    "wrongType": "Pilih dokumen DOCX atau TXT. File .doc lama tidak didukung.",
+    "tooBig": "Ukuran dokumen maksimal 15 MB.",
+    "previewFail": "Dokumen tidak dapat dipratinjau.",
+    "generateFail": "PDF tidak dapat dibuat.",
+    "pageFail": "Browser ini tidak bisa membuat halaman dokumen.",
+    "info": "Tata letak DOCX digambar di browser lalu diubah halaman demi halaman. Fitur Word yang rumit bisa terlihat sedikit berbeda, jadi periksa pratinjau sebelum mengunduh.",
+    "choose": "Pilih dokumen Word atau teks",
+    "accepts": "DOCX atau TXT · maksimal 15 MB",
+    "placeholder": "Pratinjau dokumen muncul di sini",
+    "preparing": "Menyiapkan…",
+    "convert": "Ubah ke PDF",
+    "download": "Unduh PDF",
+    "clear": "Bersihkan",
+    "ready": "PDF siap diunduh"
+  }
+}
